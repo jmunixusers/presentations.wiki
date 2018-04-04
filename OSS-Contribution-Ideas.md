@@ -32,3 +32,12 @@ HARD:
 
 Other lists:
 * [firsttimersonly.com](https://www.firsttimersonly.com)
+
+Git quickref:
+1. Fork
+2. Clone
+3. Branch (`git checkout -b FEATURE-BRANCH-NAME`)
+4. Write code!!!
+5. Commit
+6. Push (`git push origin FEATURE-BRANCH-NAME`)
+7. Pull request
