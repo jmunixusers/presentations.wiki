@@ -1,7 +1,7 @@
 Claim an idea by adding your name beside it!
 
 TRIVIAL:
-* Add name to [jmunixusers/history](https://github.com/jmunixusers/history) (for those who haven't)
+* Add name to [jmunixusers/history](https://github.com/jmunixusers/history) (for those who haven't) -BigE
 * Add name to [Roshanjossey/first-contributions](https://github.com/Roshanjossey/first-contributions)
 * Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake)
 * Fix capitalization of Gradle and Eclipse in [Zamua/less-java](https://github.com/Zamua/less-java) DIBS BY CHRISTY KOBERT
