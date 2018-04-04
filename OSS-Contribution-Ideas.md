@@ -1,0 +1,33 @@
+# Open Source Contribution Ideas
+
+Claim an idea by adding your name beside it!
+
+TRIVIAL:
+* Add name to [jmunixusers/history](https://github.com/jmunixusers/history) (for those who haven't)
+* Add name to [Roshanjossey/first-contributions](https://github.com/Roshanjossey/first-contributions)
+* Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake)
+* Fix capitalization of Gradle and Eclipse in Zamua/less-java
+* Add code markup to "-ifeellucky" and "pin_isa.H" in SHVAL readme
+* Update Pin links in uug-pin (install_pin.sh and setup_env.sh)
+    * "pin-3.6-97554-g31f0a167d-gcc-linux" instead of "pin-3.0-76991-gcc-linux"
+* Add link to Git 201 repo in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) top-level list
+* Remove references to ShareLaTeX in LaTeX.md in [jmunixusers/presentations](https://github.com/jmunixusers/presentations)
+
+EASY:
+* Add new test applications for SHVAL (copy fib and remove references to SHVAL_reportShadowValue and shvalrt.h)
+* Add new samples to y86-64 simulator (perhaps from CS:APP website?)
+* Add test programs to Zamua/less-java
+* Add new utilities or examples to CommandLine.md in jmunixusers/presentations
+* (For CSS gurus) Resize "Registers" window in y86-64 simulator so that all registers are visible without scrolling
+* Find/fix broken links in jmunixusers/presentations
+
+MODERATE:
+* Clean up utils folder in CRAFT
+* Update README on Pin 3.6 branch of SHVAL
+* Add y86 reference interpreter to jmunixusers/cs-vm-build
+
+HARD:
+* Port MPFR to use PinCRT
+* Update CRAFT to newest version of Dyninst
+* Expand rprec Pintool to support config files (for integration w/ search framework)
+* Add web analytics to jmumirror
