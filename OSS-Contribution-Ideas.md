@@ -3,7 +3,7 @@ Claim an idea by adding your name beside it!
 TRIVIAL:
 * Add name to [jmunixusers/history](https://github.com/jmunixusers/history) (for those who haven't)
 * Add name to [Roshanjossey/first-contributions](https://github.com/Roshanjossey/first-contributions)
-* Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake)
+* Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake) - Brittany
 * Fix capitalization of Gradle and Eclipse in [Zamua/less-java](https://github.com/Zamua/less-java) DIBS BY CHRISTY KOBERT
 * Add code markup to "-ifeellucky" and "pin_isa.H" in [SHVAL](https://github.com/lam2mo/shval) readme
 * Update Pin links in [lam2mo/uug-pin](https://github.com/lam2mo/uug-pin) (install_pin.sh and setup_env.sh)
