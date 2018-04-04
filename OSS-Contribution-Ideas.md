@@ -4,8 +4,8 @@ TRIVIAL:
 * Add name to [jmunixusers/history](https://github.com/jmunixusers/history) (for those who haven't)
 * Add name to [Roshanjossey/first-contributions](https://github.com/Roshanjossey/first-contributions)
 * Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake)
-* Fix capitalization of Gradle and Eclipse in Zamua/less-java
-* Add code markup to "-ifeellucky" and "pin_isa.H" in SHVAL readme
+* Fix capitalization of Gradle and Eclipse in [Zamua/less-java](https://github.com/Zamua/less-java)
+* Add code markup to "-ifeellucky" and "pin_isa.H" in [SHVAL](https://github.com/lam2mo/shval) readme
 * Update Pin links in uug-pin (install_pin.sh and setup_env.sh)
     * "pin-3.6-97554-g31f0a167d-gcc-linux" instead of "pin-3.0-76991-gcc-linux"
 * Add link to Git 201 repo in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) top-level list
@@ -20,13 +20,13 @@ EASY:
 * Find/fix broken links in [jmunixusers/presentations](https://github.com/jmunixusers/presentations)
 
 MODERATE:
-* Clean up utils folder in CRAFT
+* Clean up utils folder in [CRAFT](https://github.com/crafthpc/craft)
 * Update README on Pin 3.6 branch of [SHVAL](https://github.com/lam2mo/shval)
 * Add y86 reference interpreter to [jmunixusers/cs-vm-build](https://github.com/jmunixusers/cs-vm-build)
 
 HARD:
 * Port MPFR to use PinCRT for [SHVAL](https://github.com/lam2mo/shval)
-* Update CRAFT to newest version of Dyninst
+* Update [CRAFT](https://github.com/crafthpc/craft) to newest version of Dyninst
 * Expand rprec Pintool to support config files (for integration w/ search framework)
 * Add web analytics to jmumirror
 
