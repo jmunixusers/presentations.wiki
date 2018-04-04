@@ -1,5 +1,3 @@
-# Open Source Contribution Ideas
-
 Claim an idea by adding your name beside it!
 
 TRIVIAL:
