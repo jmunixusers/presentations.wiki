@@ -35,9 +35,9 @@ Other lists:
 
 Git quickref:
 1. Fork
-2. Clone
+2. Clone (`git clone REPO-URL`)
 3. Branch (`git checkout -b FEATURE-BRANCH-NAME`)
 4. Write code!!!
-5. Commit
+5. Commit (`git add FILES` then `git commit`)
 6. Push (`git push origin FEATURE-BRANCH-NAME`)
 7. Pull request
