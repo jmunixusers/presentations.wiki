@@ -5,7 +5,7 @@ TRIVIAL:
 * Add name to [Roshanjossey/first-contributions](https://github.com/Roshanjossey/first-contributions)
 * Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake)
 * ~Fix capitalization of Gradle and Eclipse in [Zamua/less-java](https://github.com/Zamua/less-java) DIBS BY CHRISTY KOBERT~
-* Add code markup to "-ifeellucky" and "pin_isa.H" in [SHVAL](https://github.com/lam2mo/shval) readme
+* ~Add code markup to "-ifeellucky" and "pin_isa.H" in [SHVAL](https://github.com/lam2mo/shval) readme~
 * Update Pin links in [lam2mo/uug-pin](https://github.com/lam2mo/uug-pin) (install_pin.sh and setup_env.sh)
     * "pin-3.6-97554-g31f0a167d-gcc-linux" instead of "pin-3.0-76991-gcc-linux"
 * Add link to Git 201 repo in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) top-level list
