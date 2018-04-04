@@ -27,8 +27,8 @@ MODERATE:
 HARD:
 * Port MPFR to use PinCRT for [SHVAL](https://github.com/lam2mo/shval)
 * Update [CRAFT](https://github.com/crafthpc/craft) to newest version of Dyninst
-* Expand rprec Pintool to support config files (for integration w/ search framework)
-* Add web analytics to jmumirror
+* Expand [rprec](https://github.com/crafthpc/craft/blob/master/pintool/rprec.cpp) Pintool to support config files (for integration w/ search framework)
+* Add web analytics to [lam2mo/jmumirror](https://github.com/lam2mo/jmumirror)
 
 Other lists:
 * [firsttimersonly.com](https://www.firsttimersonly.com)
