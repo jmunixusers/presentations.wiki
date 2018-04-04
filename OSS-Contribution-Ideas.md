@@ -23,7 +23,7 @@ EASY:
 MODERATE:
 * Clean up utils folder in [CRAFT](https://github.com/crafthpc/craft)
 * Update README on Pin 3.6 branch of [SHVAL](https://github.com/lam2mo/shval)
-* Add y86 reference interpreter to [jmunixusers/cs-vm-build](https://github.com/jmunixusers/cs-vm-build)
+* Add y86 reference interpreter to [jmunixusers/cs-vm-build](https://github.com/jmunixusers/cs-vm-build) - Issue [#128](https://github.com/jmunixusers/cs-vm-build/issues/128)
 
 HARD:
 * Port MPFR to use PinCRT for [SHVAL](https://github.com/lam2mo/shval)
