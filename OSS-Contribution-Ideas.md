@@ -13,7 +13,7 @@ TRIVIAL:
 
 EASY:
 * Add new test applications for [SHVAL](https://github.com/lam2mo/shval) (copy [fib](https://github.com/lam2mo/shval/tree/master/tests/fib) and remove references to SHVAL_reportShadowValue and shvalrt.h)
-* Add new samples to [y86-64 simulator](https://github.com/lam2mo/js-y86-64) (perhaps from CS:APP website?)
+* Add new samples to [y86-64 simulator](https://github.com/lam2mo/js-y86-64)
 * Add test programs to [Zamua/less-java](https://github.com/Zamua/less-java)
 * Add new utilities or examples to [CommandLine.md](https://github.com/jmunixusers/presentations/blob/master/CommandLine.md) in [jmunixusers/presentations](https://github.com/jmunixusers/presentations)
 * ~(For CSS gurus) Resize "Registers" window in [y86-64 simulator](https://github.com/lam2mo/js-y86-64) so that all registers are visible without scrolling~ [DONE!](https://github.com/lam2mo/js-y86-64/pull/1)
