@@ -31,3 +31,6 @@ HARD:
 * Update CRAFT to newest version of Dyninst
 * Expand rprec Pintool to support config files (for integration w/ search framework)
 * Add web analytics to jmumirror
+
+Other lists:
+* [firsttimersonly.com](https://www.firsttimersonly.com)
