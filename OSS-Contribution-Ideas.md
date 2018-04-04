@@ -3,13 +3,13 @@ Claim an idea by adding your name beside it!
 TRIVIAL:
 * Add name to [jmunixusers/history](https://github.com/jmunixusers/history) (for those who haven't)
 * Add name to [Roshanjossey/first-contributions](https://github.com/Roshanjossey/first-contributions)
-* Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake) - Brittany
+* Add README description for [lam2mo/autoconf](https://github.com/lam2mo/autoconf) repo (something about how this repo demonstrates GNU Autoconf and CMake)
 * Fix capitalization of Gradle and Eclipse in [Zamua/less-java](https://github.com/Zamua/less-java) DIBS BY CHRISTY KOBERT
 * Add code markup to "-ifeellucky" and "pin_isa.H" in [SHVAL](https://github.com/lam2mo/shval) readme
 * Update Pin links in [lam2mo/uug-pin](https://github.com/lam2mo/uug-pin) (install_pin.sh and setup_env.sh)
     * "pin-3.6-97554-g31f0a167d-gcc-linux" instead of "pin-3.0-76991-gcc-linux"
 * Add link to Git 201 repo in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) top-level list
-* Remove references to ShareLaTeX in [LaTeX.md](https://github.com/jmunixusers/presentations/blob/master/LaTeX.md) in [jmunixusers/presentations](https://github.com/jmunixusers/presentations)
+* Remove references to ShareLaTeX in [LaTeX.md](https://github.com/jmunixusers/presentations/blob/master/LaTeX.md) in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) - Brittany
 
 EASY:
 * Add new test applications for [SHVAL](https://github.com/lam2mo/shval) (copy [fib](https://github.com/lam2mo/shval/tree/master/tests/fib) and remove references to SHVAL_reportShadowValue and shvalrt.h)
