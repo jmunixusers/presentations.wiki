@@ -21,11 +21,11 @@ EASY:
 
 MODERATE:
 * Clean up utils folder in CRAFT
-* Update README on Pin 3.6 branch of SHVAL
-* Add y86 reference interpreter to jmunixusers/cs-vm-build
+* Update README on Pin 3.6 branch of [SHVAL](https://github.com/lam2mo/shval)
+* Add y86 reference interpreter to [jmunixusers/cs-vm-build](https://github.com/jmunixusers/cs-vm-build)
 
 HARD:
-* Port MPFR to use PinCRT
+* Port MPFR to use PinCRT for [SHVAL](https://github.com/lam2mo/shval)
 * Update CRAFT to newest version of Dyninst
 * Expand rprec Pintool to support config files (for integration w/ search framework)
 * Add web analytics to jmumirror
