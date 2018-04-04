@@ -34,10 +34,10 @@ Other lists:
 * [firsttimersonly.com](https://www.firsttimersonly.com)
 
 Git quickref:
-1. Fork
+1. Fork on Github/Bitbucket/etc.
 2. Clone (`git clone REPO-URL`)
 3. Branch (`git checkout -b FEATURE-BRANCH-NAME`)
 4. Write code!!!
 5. Commit (`git add FILES` then `git commit`)
 6. Push (`git push origin FEATURE-BRANCH-NAME`)
-7. Pull request
+7. Pull request on Github/Bitbucket/etc.
