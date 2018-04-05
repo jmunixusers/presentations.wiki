@@ -8,7 +8,7 @@ TRIVIAL:
 * ~Add code markup to "-ifeellucky" and "pin_isa.H" in [SHVAL](https://github.com/lam2mo/shval) readme~
 * Update Pin links in [lam2mo/uug-pin](https://github.com/lam2mo/uug-pin) (install_pin.sh and setup_env.sh)
     * "pin-3.6-97554-g31f0a167d-gcc-linux" instead of "pin-3.0-76991-gcc-linux"
-* Add link to Git 201 repo in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) top-level list
+* ~Add link to Git 201 repo in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) top-level list~
 * ~Remove references to ShareLaTeX in [LaTeX.md](https://github.com/jmunixusers/presentations/blob/master/LaTeX.md) in [jmunixusers/presentations](https://github.com/jmunixusers/presentations)~ - Brittany ([Done!](https://github.com/jmunixusers/presentations/pull/23))
 * Merge [forloop branch](https://github.com/Zamua/less-java/tree/forloop) into [Zamua/less-java](https://github.com/Zamua/less-java) to fix [issue 3](https://github.com/Zamua/less-java/issues/3)
 
