@@ -10,7 +10,7 @@ Claim an idea by adding your name beside it!
     * ~"pin-3.6-97554-g31f0a167d-gcc-linux" instead of "pin-3.0-76991-gcc-linux"~
 * ~Add link to Git 201 repo in [jmunixusers/presentations](https://github.com/jmunixusers/presentations) top-level list~
 * ~Remove references to ShareLaTeX in [LaTeX.md](https://github.com/jmunixusers/presentations/blob/master/LaTeX.md) in [jmunixusers/presentations](https://github.com/jmunixusers/presentations)~ - Brittany ([Done!](https://github.com/jmunixusers/presentations/pull/23))
-* Merge [forloop branch](https://github.com/Zamua/less-java/tree/forloop) into [Zamua/less-java](https://github.com/Zamua/less-java) to fix [issue 3](https://github.com/Zamua/less-java/issues/3)
+* ~Merge [forloop branch](https://github.com/Zamua/less-java/tree/forloop) into [Zamua/less-java (https://github.com/Zamua/less-java) to fix [issue 3](https://github.com/Zamua/less-java/issues/3)~
 * Disable the .retry file in [jmunixusers/cs-vm-build](https://github.com/jmunixusers/cs-vm-build) - Issue [#118](https://github.com/jmunixusers/cs-vm-build/issues/118)
 
 ## EASY:
