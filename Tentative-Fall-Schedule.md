@@ -26,6 +26,7 @@ Strawman CS240-focused sequence:
 | ?    | Text Editors  |
 | ?    | LaTeX |
 | ?    | Version Control |
+| ?    | Debugging (majority Eclipse) |
 
 Strawman CS261-focused sequence:
 
@@ -33,6 +34,6 @@ Strawman CS261-focused sequence:
 |------|-------------|
 | ?    | InstallFest |
 | ?    | Command Line / Build Tools |
-| ?    | Debugging  |
+| ?    | Debugging (majority GDB)  |
 | ?    | Text Editors |
 | ?    | Version Control |
