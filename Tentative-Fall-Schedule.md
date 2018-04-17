@@ -18,7 +18,7 @@ Strawman sequences:
 | 3    | Text Editors     | Text Editors       | Debugging (majority GDB)   |
 | 4    | Version Control  | LaTeX              | Text Editors               |
 | 5    | Debugging        | Version Control    | Version Control            |
-| 6    |                  | Debugging (majority Eclipse) | Version Control  |
+| 6    |                  | Debugging (majority Eclipse) |                  |
 
 Other topic ideas:
 
