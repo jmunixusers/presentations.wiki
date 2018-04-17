@@ -9,40 +9,22 @@ This is a work in progress version of our fall schedule
 | 5    | Summer Internship Tools panel |
 | 6    | Internship Tools Lightning Talks |
 
-Strawman generic "beginner" sequence:
+Strawman sequences:
 
-| Week | Topic/Event |
-|------|-------------|
-| ?    | InstallFest |
-| ?    | Command Line  |
-| ?    | Text Editors |
-| ?    | Version Control |
-| ?    | Debugging |
-
-Strawman CS240-focused sequence:
-
-| Week | Topic/Event |
-|------|-------------|
-| ?    | Command Line Utilities |
-| ?    | Text Editors  |
-| ?    | LaTeX |
-| ?    | Version Control |
-| ?    | Debugging (majority Eclipse) |
-
-Strawman CS261-focused sequence:
-
-| Week | Topic/Event |
-|------|-------------|
-| ?    | InstallFest |
-| ?    | Command Line / Build Tools |
-| ?    | Debugging (majority GDB)  |
-| ?    | Text Editors |
-| ?    | Version Control |
+| Week | Beginner         | CS240              | CS261                      |
+|------|------------------|--------------------|----------------------------|
+| 1    | InstallFest      | InstallFest        |  InstallFest               |
+| 2    | Command Line Nav | Command Line Utils | Command Line / Build Tools |
+| 3    | Text Editors     | Text Editors       | Debugging (majority GDB)   |
+| 4    | Version Control  | LaTeX              | Text Editors               |
+| 5    | Debugging        | Version Control    | Version Control            |
+| 6    |                  | Debugging (majority Eclipse) | Version Control  |
 
 Other topic ideas:
 
 | Topic       |
 |-------------|
-| Routing lab |
 | IOT         |
+| Routing lab |
 | RPi Cluster |
+| Yubikey     |
