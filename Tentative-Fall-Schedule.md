@@ -13,12 +13,13 @@ Strawman sequences:
 
 | Week | Beginner         | CS240              | CS261                      |
 |------|------------------|--------------------|----------------------------|
-| 1    | InstallFest      | InstallFest        |  InstallFest               |
-| 2    | Command Line Nav | Command Line Utils | Command Line / Build Tools |
-| 3    | Text Editors     | Text Editors       | Debugging (majority GDB)   |
-| 4    | Version Control  | LaTeX              | Text Editors               |
-| 5    | Debugging        | Version Control    | Version Control            |
-| 6    |                  | Debugging (majority Eclipse) |                  |
+| 1    | Student Org Night| Student Org Night  | Student Org Night          |
+| 2    | InstallFest      | InstallFest        |  InstallFest               |
+| 3    | Command Line Nav | Command Line Utils | Command Line / Build Tools |
+| 4    | Text Editors     | Text Editors       | Debugging (majority GDB)   |
+| 5    | Version Control  | LaTeX              | Text Editors               |
+| 6    | Debugging        | Version Control    | Version Control            |
+| 7    |                  | Debugging (majority Eclipse) |                  |
 
 Other topic ideas:
 
