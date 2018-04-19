@@ -23,9 +23,11 @@ Strawman sequences:
 
 Other topic ideas:
 
-| Topic       |
-|-------------|
-| IOT         |
-| Routing lab |
-| RPi Cluster |
-| Yubikey     |
+| Topic                  |
+|------------------------|
+| IOT                    |
+| Routing lab            |
+| RPi Cluster            |
+| Yubikey                |
+| Jenkins/Maven deepdive |
+| Comparative distros    |
