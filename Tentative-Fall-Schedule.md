@@ -23,11 +23,11 @@ Strawman sequences:
 
 Other topic ideas:
 
-| Topic                  |
-|------------------------|
-| IOT                    |
-| Routing lab            |
-| RPi Cluster            |
-| Yubikey                |
-| Jenkins/Maven deepdive |
-| Comparative distros    |
+| Topic                  | Sponsor           | Notes                                |
+|------------------------|-------------------|--------------------------------------|
+| IOT                    | Ripley            | Possibly ESP8266 sending Morse       |
+| Routing lab            | Ripley            | Same ole' Mikrotik lab, maybe bigger |
+| RPi Cluster            | Ripley            | MPI/Kube?, requires purchases        |
+| Yubikey                | Ripley            | Pre-sell Yubikeys, demo GPG/SSH/Duo  |
+| Jenkins/Maven deepdive | Christy           | Continuation of lightning talk       |
+| Comparative distros    | Alan/McGloin      | Half serious, half not               |
