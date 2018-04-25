@@ -31,3 +31,4 @@ Other topic ideas:
 | Yubikey                | Ripley            | Pre-sell Yubikeys, demo GPG/SSH/Duo  |
 | Jenkins/Maven deepdive | Christy           | Continuation of lightning talk       |
 | Comparative distros    | Alan/McGloin      | Half serious, half not               |
+| Awk                    | Dr. Lam           | Likely a guest speaker               |
