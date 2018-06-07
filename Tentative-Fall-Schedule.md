@@ -32,3 +32,4 @@ Other topic ideas:
 | Jenkins/Maven deepdive | Christy           | Continuation of lightning talk       |
 | Comparative distros    | Alan/McGloin      | Half serious, half not               |
 | Awk                    | Dr. Lam           | Likely a guest speaker               |
+| ElasticSearch          | Ripley            | Data mgmt for UUG, maybe threat hunting for CyberDef |
