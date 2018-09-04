@@ -1,13 +1,20 @@
-This is a work in progress version of our fall schedule
+This is a work in progress version of our fall schedule, as drafted by UUG Exec on 9/3/18.
 
 | Week | Topic/Event |
 |------|-------------|
-| 1    | Student Org Night |
-| 2    | InstallFest |
+| 1    | Student Org Night / InstallFest |
+| 2    | CS Mixer / VM build process |
 | 3    | Lightning Talks |
-| 4    | Command Line |
-| 5    | Summer Internship Tools panel |
-| 6    | Internship Tools Lightning Talks |
+| 4    | GDB |
+| 5    | Summer Internship panel |
+| 6    | Building a website |
+| 7    | git |
+| 8    | vim |
+| 9    | TBD / SMS app development |
+| 10   | ^^ continued |
+| 11   | ^^ continued |
+| 12   | Thanksgiving |
+| 13   | Lightning talks |
 
 Strawman sequences:
 
