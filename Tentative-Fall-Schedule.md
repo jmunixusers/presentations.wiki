@@ -5,7 +5,7 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 1    | Student Org Night / InstallFest |
 | 2    | CS Mixer / VM build process |
 | 3    | Lightning Talks |
-| 4    | GDB |
+| 4    | JGrasp visual debug walk-through, GDB |
 | 5    | Summer Internship panel |
 | 6    | Building a website |
 | 7    | git |
@@ -14,7 +14,7 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 10   | ^^ continued |
 | 11   | ^^ continued |
 | 12   | Thanksgiving |
-| 13   | Lightning talks |
+| 13   | Lightning talks (on request) |
 
 Strawman sequences:
 
