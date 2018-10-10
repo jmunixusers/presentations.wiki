@@ -7,7 +7,7 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 3    | Lightning Talks | 13 |
 | 4    | JGrasp visual debug walk-through, GDB | 19 |
 | 5    | Summer Internship panel | 24 |
-| 6    | vim/git/web |
+| 6    | vim/git/web | 14 |
 | 7    | vim/git/web |
 | 8    | vim/git/web |
 | 9    | TBD / SMS app development |
