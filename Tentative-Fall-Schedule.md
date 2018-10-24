@@ -7,11 +7,11 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 3    | Lightning Talks | 13 |
 | 4    | JGrasp visual debug walk-through, GDB | 19 |
 | 5    | Summer Internship panel | 24 |
-| 6    | vim/git/web | 14 |
-| 7    | vim/git/web | 15 |
-| 8    | vim/git/web |
+| 6    | Vim & Basic git | 14 |
+| 7    | Collaborative git | 15 |
+| 8    | GitHub pages | 6 |
 | 9    | TBD / SMS app development |
-| 10   | ^^ continued |
+| 10   | ^^ continued | 
 | 11   | ^^ continued |
 | 12   | Thanksgiving |
 | 13   | Lightning talks (on request) |
