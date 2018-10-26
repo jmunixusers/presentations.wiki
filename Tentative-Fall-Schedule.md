@@ -10,9 +10,9 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 6    | Vim & Basic git | 14 |
 | 7    | Collaborative git | 15 |
 | 8    | GitHub pages | 6 |
-| 9    | TBD / SMS app development |
-| 10   | ^^ continued | 
-| 11   | ^^ continued |
+| 9    | Charro break |
+| 10   | Elastic Stack | 
+| 11   | TBD | |
 | 12   | Thanksgiving |
 | 13   | Lightning talks (on request) |
 
