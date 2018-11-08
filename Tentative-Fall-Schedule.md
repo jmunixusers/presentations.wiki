@@ -11,7 +11,7 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 7    | Collaborative git | 15 |
 | 8    | GitHub pages | 6 |
 | 9    | Charro break | 11 |
-| 10   | Elastic Stack | 
+| 10   | Elastic Stack | 10 |
 | 11   | TBD | |
 | 12   | Thanksgiving |
 | 13   | Lightning talks (on request) |
