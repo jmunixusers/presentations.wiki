@@ -12,7 +12,7 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 8    | GitHub pages | 6 |
 | 9    | Charro break | 11 |
 | 10   | Elastic Stack | 10 |
-| 11   | TBD | |
+| 11   | code.gov | |
 | 12   | Thanksgiving |
 | 13   | Lightning talks (on request) |
 
