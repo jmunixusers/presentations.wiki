@@ -14,7 +14,7 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 10   | Elastic Stack | 10 |
 | 11   | code.gov | 6 |
 | 12   | Thanksgiving |
-| 13   | Lightning talks (on request) |
+| 13   | Lightning talks (on request) | 9 |
 
 Strawman sequences:
 
