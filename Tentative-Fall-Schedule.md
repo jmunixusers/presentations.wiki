@@ -15,6 +15,7 @@ This is a work in progress version of our fall schedule, as drafted by UUG Exec 
 | 11   | code.gov | 6 |
 | 12   | Thanksgiving |
 | 13   | Lightning talks (on request) | 9 |
+| 14 | Charro party | 16 |
 
 Strawman sequences:
 
