@@ -2,4 +2,5 @@ Welcome to the presentations wiki! This wiki is for temporary content for ongoin
 
 Pages:
 * [[OSS Contribution Ideas]]
-* [[Tentative Fall Schedule]]
+* [[Fall 2018 Schedule]]
+* [[Spring 2019 Schedule]]
