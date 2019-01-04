@@ -26,3 +26,6 @@
 | Topic | Sponsor/Possible presenter | Notes |
 |-------|----------------------------|-------|
 | systemd | Kyle Laker | |
+| modulefiles | Mike Lam | |
+| zsh | |
+| Rust | |
