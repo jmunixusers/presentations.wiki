@@ -31,3 +31,4 @@
 | Rust                 |                            |                   |
 | Networking / Routing | Ripley                     | Possibly two weeks|
 | IOT                  | Ripley                     |                   |
+| asciinema            |                            |                   |
