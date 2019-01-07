@@ -34,3 +34,5 @@
 | asciinema            |                            |                   |
 | LaTeX                |                            |                   |
 | Command Line         |                            |                   |
+| Tmux for dummies     | Mike McGloin               |                   |
+| WMs/DMs              | Mike McGloin               | Expand to more customization options?|
