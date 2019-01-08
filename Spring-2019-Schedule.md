@@ -1,25 +1,26 @@
 ## Semester Calendar
 
-| Date  | Event |
-|-------|-------|
-| 01/07 | First day of classes |
-| 01/09 | Welcome back Charro  |
-| 01/16 | InstallFest (*maybe week after?*) |
-| 01/23 | |
-| 01/30 | |
-| 02/06 | |
-| 02/13 | |
-| 02/20 | |
-| 02/27 | |
-| 03/06 | Spring Break: No real meeting |
-| 03/13 | |
-| 03/20 | |
-| 03/27 | |
-| 04/03 | |
-| 04/10 | |
-| 04/17 | Lightning talks |
-| 04/24 | Charro |
-| 05/01 | E-Hall |
+| Date    | Event                         | Presenter   | Attendance |
+|---------|-------------------------------|-------------|------------|
+| 01/07   | First day of classes          |             |            |
+| 01/09   | Welcome back Charro           |             |            |
+| 01/16   | InstallFest                   | All         |            |
+| 01/23   | LaTeX                         | Lam         |            |
+| 01/30   | Command line                  | Ryan & Cole |            |
+| 02/06   | Tmux (maybe CLI continuation) | McGloin     |            |
+| 02/13   | Networking/Routing (LAN)      | Ripley      |            |
+| 02/20   | Networking/Routing (WAN)      | Ripley      |            |
+| 02/27   | Zsh                           | Laker       |            |
+| 03/06   | Spring Break: No real meeting | All         |            |
+| 03/13   | asciinema / Elections         | Laker       |            |
+| 03/20   | systemd                       | Laker       |            |
+| 3/22-23 | CAPWIC                        | All         |            |
+| 03/27   | Window/Desktop managers       | McGloin     |            |
+| 04/03   | TBD                           |             |            |
+| 04/10   | TBD                           |             |            |
+| 04/17   | Lightning talks               | All         |            |
+| 04/24   | Charro                        |             |            |
+| 05/01   | E-Hall                        |             |            |
 
 ## Meeting ideas
 
