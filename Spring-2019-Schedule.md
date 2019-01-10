@@ -3,7 +3,7 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 01/07   | First day of classes          |             |            |
-| 01/09   | Welcome back Charro           |             |            |
+| 01/09   | Welcome back Charro           |             | 12         |
 | 01/16   | InstallFest                   | All         |            |
 | 01/23   | LaTeX                         | Lam         |            |
 | 01/30   | Command line                  | Ryan & Cole |            |
@@ -11,7 +11,7 @@
 | 02/13   | Networking/Routing (LAN)      | Ripley      |            |
 | 02/20   | Networking/Routing (WAN)      | Ripley      |            |
 | 02/27   | Zsh                           | Laker       |            |
-| 03/06   | Spring Break: No real meeting | All         |            |
+| 03/06   | Spring Break: No real meeting |             |            |
 | 03/13   | asciinema / Elections         | Laker       |            |
 | 03/20   | systemd                       | Laker       |            |
 | 3/22-23 | CAPWIC                        | All         |            |
