@@ -7,7 +7,7 @@
 | 01/16   | InstallFest                   | All         | 22         |
 | 01/23   | LaTeX                         | Lam         | 12         |
 | 01/30   | Command line                  | Ryan & Cole | 14         |
-| 02/06   | Tmux (maybe CLI continuation) | McGloin     |            |
+| 02/06   | Tmux (maybe CLI continuation) | McGloin     | 15         |
 | 02/13   | Networking/Routing (LAN)      | Ripley      |            |
 | 02/20   | Networking/Routing (WAN)      | Ripley      |            |
 | 02/27   | Zsh                           | Laker       |            |
