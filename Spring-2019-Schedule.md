@@ -9,14 +9,14 @@
 | 01/30   | Command line                  | Ryan & Cole | 14         |
 | 02/06   | Tmux (maybe CLI continuation) | McGloin     | 15         |
 | 02/13   | Networking/Routing (LAN)      | Ripley      | 15         |
-| 02/20   | Networking/Routing (WAN)      | Ripley      |            |
-| 02/27   | Zsh                           | Laker       |            |
+| 02/20   | Snow day                      |             |            |
+| 02/27   | Networking/Routing (WAN)      | Ripley      |            |
 | 03/06   | Spring Break: No real meeting |             |            |
 | 03/13   | asciinema / Elections         | Laker       |            |
 | 03/20   | systemd                       | Laker       |            |
 | 3/22-23 | CAPWIC                        | All         |            |
 | 03/27   | Window/Desktop managers       | McGloin     |            |
-| 04/03   | TBD                           |             |            |
+| 04/03   | Zsh                           | Laker       |            |
 | 04/10   | TBD                           |             |            |
 | 04/17   | Lightning talks               | All         |            |
 | 04/24   | Charro                        |             |            |
