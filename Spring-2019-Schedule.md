@@ -7,11 +7,11 @@
 | 01/16   | InstallFest                   | All         | 22         |
 | 01/23   | LaTeX                         | Lam         | 12         |
 | 01/30   | Command line                  | Ryan & Cole | 14         |
-| 02/06   | Tmux (maybe CLI continuation) | McGloin     | 15         |
-| 02/13   | Networking/Routing (LAN)      | Ripley      | 15         |
+| 02/06   | tmux                          | McGloin     | 15         |
+| 02/13   | Networking/Routing (LAN/OSPF) | Ripley      | 15         |
 | 02/20   | Snow day                      |             |            |
-| 02/27   | Networking/Routing (WAN)      | Ripley      |            |
-| 03/06   | Spring Break: No real meeting |             |            |
+| 02/27   | Networking/Routing (WAN/BGP)  | Ripley      |            |
+| 03/06   | Spring Break                  |             |            |
 | 03/13   | asciinema / Elections         | Laker       |            |
 | 03/20   | systemd                       | Laker       |            |
 | 3/22-23 | CAPWIC                        | All         |            |
