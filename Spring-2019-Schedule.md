@@ -10,7 +10,7 @@
 | 02/06   | tmux                          | McGloin     | 15         |
 | 02/13   | Networking/Routing (LAN/OSPF) | Ripley      | 15         |
 | 02/20   | Snow day                      |             |            |
-| 02/27   | Networking/Routing (WAN/BGP)  | Ripley      |            |
+| 02/27   | Networking/Routing (WAN/BGP)  | Ripley      | 15         |
 | 03/06   | Spring Break                  |             |            |
 | 03/13   | asciinema / Elections         | Laker       |            |
 | 03/20   | systemd                       | Laker       |            |
