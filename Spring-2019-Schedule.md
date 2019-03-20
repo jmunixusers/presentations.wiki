@@ -32,14 +32,6 @@
 
 | Topic                | Sponsor/Possible presenter | Notes             |
 |----------------------|----------------------------|-------------------|
-| systemd              | Kyle Laker                 |                   |
 | modulefiles          | Mike Lam                   |                   |
-| zsh                  |                            |                   |
 | Rust                 |                            |                   |
-| Networking / Routing | Ripley                     | Possibly two weeks|
 | IOT                  | Ripley                     |                   |
-| asciinema            |                            |                   |
-| LaTeX                |                            |                   |
-| Command Line         |                            |                   |
-| Tmux for dummies     | Mike McGloin               |                   |
-| WMs/DMs              | Mike McGloin               | Expand to more customization options?|
