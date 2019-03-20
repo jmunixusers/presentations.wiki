@@ -13,7 +13,7 @@
 | 02/27   | Networking/Routing (WAN/BGP)  | Ripley      | 15         |
 | 03/06   | Spring Break                  |             |            |
 | 03/13   | asciinema / Elections         | Laker       | 15         |
-| 03/20   | Window/Desktop managers       | McGloin     |            |
+| 03/20   | Window/Desktop managers       | McGloin     | 14         |
 | 3/22-23 | CAPWIC                        | All         |            |
 | 03/27   | NextCloud                     | Lam         |            |
 | 04/03   | Zsh                           | Laker       |            |
@@ -21,6 +21,12 @@
 | 04/17   | Lightning talks               | All         |            |
 | 04/24   | Charro                        |             |            |
 | 05/01   | E-Hall                        |             |            |
+
+## What-are-you-working-on
+
+| Topic                | Date                       | Presenter         |
+|----------------------|----------------------------|-------------------|
+| Marp                 | 3/20                       | McGloin           |
 
 ## Meeting ideas
 
