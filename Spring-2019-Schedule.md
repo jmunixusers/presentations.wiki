@@ -15,7 +15,7 @@
 | 03/13   | asciinema / Elections         | Laker       | 15         |
 | 03/20   | Window/Desktop managers       | McGloin     | 14         |
 | 3/22-23 | CAPWIC                        | All         |            |
-| 03/27   | NextCloud                     | Lam         |            |
+| 03/27   | NextCloud                     | Lam         | 11         |
 | 04/03   | Zsh                           | Laker       |            |
 | 04/10   | systemd                       | Laker       |            |
 | 04/17   | Lightning talks               | All         |            |
