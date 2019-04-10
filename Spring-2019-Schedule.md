@@ -17,7 +17,7 @@
 | 3/22-23 | CAPWIC                        | All         |            |
 | 03/27   | NextCloud                     | Lam         | 11         |
 | 04/03   | Zsh                           | Laker       | 13         |
-| 04/10   | systemd                       | Laker       |            |
+| 04/10   | systemd                       | Laker       | 13         |
 | 04/17   | Lightning talks               | All         |            |
 | 04/24   | Charro                        |             |            |
 | 05/01   | E-Hall                        |             |            |
