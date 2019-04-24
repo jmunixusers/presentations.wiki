@@ -19,7 +19,7 @@
 | 04/03   | Zsh                           | Laker       | 13         |
 | 04/10   | systemd                       | Laker       | 13         |
 | 04/17   | Lightning talks               | All         | 16         |
-| 04/24   | Charro                        |             |            |
+| 04/24   | Charro                        |             | 14         |
 | 05/01   | E-Hall                        |             |            |
 
 ## What-are-you-working-on
