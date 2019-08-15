@@ -2,10 +2,9 @@
 
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
-| 8/28    | CS101 InstalFest / Charro     |             |            |
-| 8/30    | Student Org Night             |             |            |
-| 9/4     | UUG InstallFest               |             |            |
-| 9/11    |                               |             |            |
+| 8/28    | CS101 InstallFest / Org Night |             |            |
+| 9/4     | CS Senior Night               |             |            |
+| 9/11    | InstallFest                   |             |            |
 | 9/18    |                               |             |            |
 | 9/25    |                               |             |            |
 | 10/2    |                               |             |            |
