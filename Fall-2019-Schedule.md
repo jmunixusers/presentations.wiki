@@ -3,13 +3,13 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 8/28    | CS101 InstallFest / Org Night |             |            |
-| 9/4     | CS Senior Night               |             |            |
+| 9/4     | CS Senior Night / Club Mixer  |             |            |
 | 9/11    | InstallFest                   |             |            |
-| 9/18    |                               |             |            |
-| 9/25    |                               |             |            |
-| 10/2    |                               |             |            |
-| 10/9    |                               |             |            |
-| 10/16   |                               |             |            |
+| 9/18    | Command line                  |             |            |
+| 9/25    | Debugging                     |             |            |
+| 10/2    | Internship panel              |             |            |
+| 10/9    | Text editors                  |             |            |
+| 10/16   | Lightning talks               |             |            |
 | 10/23   |                               |             |            |
 | 10/30   |                               |             |            |
 | 11/6    |                               |             |            |
