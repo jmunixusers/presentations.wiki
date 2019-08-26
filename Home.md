@@ -1,4 +1,4 @@
-Welcome to the presentations wiki! This wiki is for temporary content for ongoing presentations or meetings.
+Welcome to the presentations wiki! Semester calendars are available below to see what meetings are coming up, or what we've done in years past.
 
 Pages:
 * [[Fall 2019 Schedule]]
