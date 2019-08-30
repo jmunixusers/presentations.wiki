@@ -2,7 +2,7 @@
 
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
-| 8/28    | CS101 InstallFest / Org Night |             |            |
+| 8/28    | CS101 InstallFest / Org Night |             | 210 / 33   |
 | 9/4     | CS Senior Night / Club Mixer  |             |            |
 | 9/11    | InstallFest                   |             |            |
 | 9/18    | Command line                  |             |            |
