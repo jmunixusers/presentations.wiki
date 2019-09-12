@@ -3,8 +3,8 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 8/28    | CS101 InstallFest / Org Night |             | 210 / 33   |
-| 9/4     | CS Senior Night / Club Mixer  |             |            |
-| 9/11    | InstallFest                   |             |            |
+| 9/5     | Club Mixer                    |             | 17         |
+| 9/11    | InstallFest                   |             | 20         |
 | 9/18    | Command line                  |             |            |
 | 9/25    | Debugging                     | Lam         |            |
 | 10/2    | Internship panel              |             |            |
