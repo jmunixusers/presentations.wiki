@@ -5,7 +5,7 @@
 | 8/28    | CS101 InstallFest / Org Night |             | 210 / 33   |
 | 9/5     | Club Mixer                    |             | 17         |
 | 9/11    | InstallFest                   |             | 20         |
-| 9/18    | Command line                  | Ryan/Cole   | 19         |
+| 9/18    | Command line                  | Ryan/Cole   | 20         |
 | 9/25    | Debugging                     | Lam         |            |
 | 10/2    | Internship panel              |             |            |
 | 10/9    | Text editors                  |             |            |
