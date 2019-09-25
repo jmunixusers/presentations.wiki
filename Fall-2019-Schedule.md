@@ -6,7 +6,7 @@
 | 9/5     | Club Mixer                    |             | 17         |
 | 9/11    | InstallFest                   |             | 20         |
 | 9/18    | Command line                  | Ryan/Cole   | 20         |
-| 9/25    | Debugging                     | Lam         |            |
+| 9/25    | Debugging                     | Lam         | 23         |
 | 10/2    | Internship panel              |             |            |
 | 10/9    | Text editors                  |             |            |
 | 10/16   | Lightning talks               |             |            |
