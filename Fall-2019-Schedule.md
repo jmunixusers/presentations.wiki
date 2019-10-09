@@ -8,7 +8,7 @@
 | 9/18    | Command line                  | Ryan/Cole   | 20         |
 | 9/25    | Debugging                     | Lam         | 27         |
 | 10/2    | Internship panel              |             | 31         |
-| 10/9    | Text editors                  |             | 17         |
+| 10/9    | Text editors                  | McG/Ryan    | 18         |
 | 10/16   | Lightning talks               |             |            |
 | 10/23   |                               |             |            |
 | 10/30   |                               |             |            |
