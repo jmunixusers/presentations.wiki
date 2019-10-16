@@ -9,7 +9,7 @@
 | 9/25    | Debugging                     | Lam         | 27         |
 | 10/2    | Internship panel              |             | 31         |
 | 10/9    | Text editors                  | McG/Ryan    | 18         |
-| 10/16   | Lightning talks               |             |            |
+| 10/16   | Lightning talks               |             | 16         |
 | 10/23   | Git 101                       | Ripley      |            |
 | 10/30   | Git 201                       | Ripley      |            |
 | 11/6    |                               |             |            |
