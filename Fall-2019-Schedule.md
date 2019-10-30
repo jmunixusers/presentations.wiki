@@ -11,7 +11,7 @@
 | 10/9    | Text editors                  | McG/Ryan    | 18         |
 | 10/16   | Lightning talks               |             | 17         |
 | 10/23   | Git 101 / 201                 | Ripley      | 16         |
-| 10/30   | Git 301                       | Ripley      |            |
+| 10/30   | Git 301                       | Ripley      | 16         |
 | 11/6    |                               |             |            |
 | 11/13   |                               |             |            |
 | 11/20   | Lightning talks               |             |            |
