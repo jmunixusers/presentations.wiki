@@ -13,7 +13,7 @@
 | 10/23   | Git 101 / 201                 | Ripley      | 16         |
 | 10/30   | Git 301                       | Ripley      | 16         |
 | 11/6    | Scripting                     | McG         | 23         |
-| 11/13   | tmux                          | McG         |            |
+| 11/13   | tmux                          | McG         | 18         |
 | 11/20   | Lightning talks               |             |            |
 | 11/27   | Thanksgiving                  |             |            |
 | 12/04   | Charro                        |             |            |
