@@ -16,5 +16,5 @@
 | 11/13   | tmux                          | McG         | 19         |
 | 11/20   | Lightning talks               |             | 12         |
 | 11/27   | Thanksgiving                  |             |            |
-| 12/04   | Charro                        |             |            |
+| 12/04   | Sabor                         |             | 14         |
 | 12/11   | E-Hall                        |             |            |
