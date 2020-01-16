@@ -2,7 +2,7 @@
 
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
-| 1/15    | Welcome back dinner           |             |            |
+| 1/15    | Welcome back dinner           |             | 9          |
 | 1/22    | Container intro & overview    | Ripley      |            |
 | 1/29    | Docker/buildah intro          | Ripley      |            |
 | 2/1     | NSA Museum Trip               |             |            |
