@@ -3,7 +3,7 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 1/15    | Welcome back dinner           |             | 9          |
-| 1/22    | InstallFest                   |             |            |
+| 1/22    | InstallFest                   |             | 34         |
 | 1/29    | Container intro & overview    | Ripley      |            |
 | 2/1     | NSA Museum Trip               |             |            |
 | 2/5     | Docker/buildah intro          | Ripley      |            |
