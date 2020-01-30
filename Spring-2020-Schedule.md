@@ -4,7 +4,7 @@
 |---------|-------------------------------|-------------|------------|
 | 1/15    | Welcome back dinner           |             | 9          |
 | 1/22    | InstallFest                   |             | 34         |
-| 1/29    | Container intro & overview    | Ripley      |            |
+| 1/29    | Container intro & overview    | Ripley      | 15         |
 | 2/1     | NSA Museum Trip               |             |            |
 | 2/5     | Docker/buildah intro          | Ripley      |            |
 | 2/12    | Container/K8s CI/CD intro     | Ripley      |            |
