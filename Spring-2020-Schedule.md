@@ -20,6 +20,7 @@
 | 4/22    |                               |             |            |
 | 4/29    | Sabor                         |             |            |
 | 5/6     | Finals week (E-Hall)          |             |            |
+_If an event is rescheduled, make sure normanap@ is notified._
 
 ### Extra ideas
 * [MIT Missing Semester](https://missing.csail.mit.edu/)
