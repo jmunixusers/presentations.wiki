@@ -9,7 +9,7 @@
 | 2/5     | Docker/buildah intro          | Ripley      | 11         |
 | 2/12    | Container/K8s CI/CD intro     | Ripley      | 18         |
 | 2/19    | LaTeX                         | Lam         | 13         |
-| 2/26    | Alumni lightning talks        |             |            |
+| 2/26    | Alumni lightning talks        |             | 16         |
 | 3/4     | Arduino                       | Cole        |            |
 | 3/11    | Spring break                  |             |            |
 | 3/18    | Lightning talks               |             |            |
