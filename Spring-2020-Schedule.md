@@ -12,7 +12,7 @@
 | 2/26    | Alumni lightning talks        |             | 16         |
 | 3/4     | Arduino                       | Cole        | 18         |
 | 3/11    | Spring break                  |             |            |
-| 3/18    | Lightning talks               |             |            |
+| 3/18    | Lightning talks               |             | 11         |
 | 3/25    | Elections / Matrix Creator    | Richard     |            |
 | 4/1     | Awk                           | Brent       |            |
 | 4/8     |                               |             |            |
