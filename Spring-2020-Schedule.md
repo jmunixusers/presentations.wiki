@@ -15,7 +15,7 @@
 | 3/18    | Lightning talks               |             | 11         |
 | 3/25    | Elections / Matrix Creator    | Richard     | 12         |
 | 4/1     | Awk                           | Brent       | 10         |
-| 4/8     |                               |             |            |
+| 4/8     | Elasticsearch                 | Ripley      | 10         |
 | 4/15    |                               |             |            |
 | 4/22    |                               |             |            |
 | 4/29    | Sabor                         |             |            |
