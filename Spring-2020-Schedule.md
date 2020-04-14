@@ -16,10 +16,10 @@
 | 3/25    | Elections / Matrix Creator    | Richard     | 12         |
 | 4/1     | Awk                           | Brent       | 10         |
 | 4/8     | Elasticsearch                 | Ripley      | 10         |
-| 4/15    |                               |             |            |
+| 4/15    | Serverless/FaaS               | Lam         |            |
 | 4/22    |                               |             |            |
-| 4/29    | Sabor                         |             |            |
-| 5/6     | Finals week (E-Hall)          |             |            |
+| 4/29    | Taco Bell delivery            |             |            |
+| 5/6     | Finals week                   |             |            |
 
 _If an event is rescheduled, make sure normanap@ is notified._
 
