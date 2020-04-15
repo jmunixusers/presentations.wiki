@@ -5,6 +5,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Scheduled events
 | Dates   | Cost | Event Name & URL |
 | ------- | ---- | ---------------- |
+| 4/23    | $0   | [Elastic{ON} Tour Americas East](https://www.elastic.co/elasticon/tour/raleigh) |
 | 4/28-29 | $0   | [Red Hat Summit](https://www.redhat.com/en/summit) |
 | 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
 
