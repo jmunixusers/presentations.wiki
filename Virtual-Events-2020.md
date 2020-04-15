@@ -1,0 +1,13 @@
+#  Upcoming virtual tech events
+
+Many technology conferences have gone online in 2020 and reduced or eliminated the attendance fees. Please add such events that may be of interest to UUG members below (sorted by start date).
+
+## Scheduled events
+| Dates   | Cost | Event Name & URL |
+| ------- | ---- | ---------------- |
+| 4/28-29 | $0   | [Red Hat Summit](https://www.redhat.com/en/summit) |
+| 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
+
+## Events still in planning
+- [EclipseCon](https://blogs.eclipse.org/post/paul-white/eclipsecon-2020-be-held-virtual-event)
+- [PyCon](https://us.pycon.org/2020/online/)
