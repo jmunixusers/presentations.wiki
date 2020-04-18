@@ -7,6 +7,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | ------- | ---- | ---------------- |
 | 4/23    | $0   | [Elastic{ON} Tour Americas East](https://www.elastic.co/elasticon/tour/raleigh) |
 | 4/28-29 | $0   | [Red Hat Summit](https://www.redhat.com/en/summit) |
+| 5/1     | $0   | [DerpCon](https://derpcon.io/)                     |
 | 5/6     | $0   | [GitHub Satellite](https://githubsatellite.com/)   |
 | 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
 
