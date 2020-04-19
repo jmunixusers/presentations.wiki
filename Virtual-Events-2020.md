@@ -10,7 +10,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 5/1     | $0   | [DerpCon](https://derpcon.io/)                     |
 | 5/6     | $0   | [GitHub Satellite](https://githubsatellite.com/)   |
 | 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
-| 5/12-14 | $0   | [RedisConf20](https://events.redislabs.com/redisconf20/ |
+| 5/12-14 | $0   | [RedisConf20](https://events.redislabs.com/redisconf20/) |
 | 5/13-14 | $0   | [Chatbot Summit](https://www.chatbotsummit.com/virtualvegas) |
 | 5/13-14 | $0   | [VMWare Carbon Black Connect](https://www.carbonblack.com/connect20/) |
 | 5/28    | $0   | [DockerCon](https://www.docker.com/dockercon/)     |
