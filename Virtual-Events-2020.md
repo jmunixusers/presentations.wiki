@@ -10,6 +10,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 5/1     | $0   | [DerpCon](https://derpcon.io/)                     |
 | 5/6     | $0   | [GitHub Satellite](https://githubsatellite.com/)   |
 | 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
+| 6/22-24 | $0   | [ISC High Performance](https://www.isc-hpc.com/)   |
 
 ## Courses and training
 * [Elastic](https://training.elastic.co/learn-from-home)
