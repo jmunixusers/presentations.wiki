@@ -11,6 +11,9 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 5/6     | $0   | [GitHub Satellite](https://githubsatellite.com/)   |
 | 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
 
+## Courses and training
+* [Elastic](https://training.elastic.co/learn-from-home)
+
 ## Events still in planning
 - [EclipseCon](https://blogs.eclipse.org/post/paul-white/eclipsecon-2020-be-held-virtual-event)
 - [PyCon](https://us.pycon.org/2020/online/)
