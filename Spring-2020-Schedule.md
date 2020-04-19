@@ -17,7 +17,7 @@
 | 4/1     | Awk                           | Brent       | 10         |
 | 4/8     | Elasticsearch                 | Ripley      | 10         |
 | 4/15    | Serverless/FaaS               | Lam         | 11         |
-| 4/22    |                               |             |            |
+| 4/22    | Lightning Talks               |             |            |
 | 4/29    | Taco Bell delivery            |             |            |
 | 5/6     | Finals week                   |             |            |
 
