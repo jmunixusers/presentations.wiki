@@ -13,6 +13,8 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 
 ## Courses and training
 * [Elastic](https://training.elastic.co/learn-from-home)
+* [IBM](https://www.ibm.com/blogs/ibm-training/free-training-to-update-skills/)
+* [Oracle](https://blogs.oracle.com/academy/oracle-academy-offers-free-online-resources-for-educators-and-students-to-access-from-home)
 
 ## Events still in planning
 - [EclipseCon](https://blogs.eclipse.org/post/paul-white/eclipsecon-2020-be-held-virtual-event)
