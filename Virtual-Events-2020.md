@@ -14,6 +14,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 5/13-14 | $0   | [Chatbot Summit](https://www.chatbotsummit.com/virtualvegas) |
 | 5/13-14 | $0   | [VMWare Carbon Black Connect](https://www.carbonblack.com/connect20/) |
 | 5/28    | $0   | [DockerCon](https://www.docker.com/dockercon/)     |
+| 6/2-3   | $0   | [Cisco Live](https://www.ciscolive.com/us.html)    |
 | 6/8-12  | $0   | [WIT Connect](https://womenimpacttech.com/wit-connect) |
 | 6/9-10  | $0   | [MongoDB World](https://www.mongodb.com/world)     |
 | 6/17-18 | $0   | [VeeamON](https://www.veeam.com/veeamon)           |
@@ -25,7 +26,6 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 * [Oracle](https://blogs.oracle.com/academy/oracle-academy-offers-free-online-resources-for-educators-and-students-to-access-from-home)
 
 ## Events still in planning
-- [Cisco Live](https://www.ciscolive.com/us.html)
 - [EclipseCon](https://blogs.eclipse.org/post/paul-white/eclipsecon-2020-be-held-virtual-event)
 - [PyCon](https://us.pycon.org/2020/online/)
 
