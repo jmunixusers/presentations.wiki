@@ -19,6 +19,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 6/9-10  | $0   | [MongoDB World](https://www.mongodb.com/world)     |
 | 6/17-18 | $0   | [VeeamON](https://www.veeam.com/veeamon)           |
 | 6/22-24 | $0   | [ISC High Performance](https://www.isc-hpc.com/)   |
+| 6/22-24 | $0   | [HashiConf Digital](https://hashiconf.com/digital/)|
 
 ## Courses and training
 * [Elastic](https://training.elastic.co/learn-from-home)
