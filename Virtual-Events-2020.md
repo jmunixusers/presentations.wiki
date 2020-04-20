@@ -27,6 +27,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 
 ## Events still in planning
 - [EclipseCon](https://blogs.eclipse.org/post/paul-white/eclipsecon-2020-be-held-virtual-event)
+- [psconf.eu](https://powershell.one/psconfeu/psconf.eu-2020/about)
 - [PyCon](https://us.pycon.org/2020/online/)
 
 ## Resources
