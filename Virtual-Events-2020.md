@@ -5,10 +5,6 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Scheduled events
 | Dates   | Cost | Event Name & URL |
 | ------- | ---- | ---------------- |
-| 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
-| 5/12-14 | $0   | [RedisConf20](https://events.redislabs.com/redisconf20/) |
-| 5/13-14 | $0   | [Chatbot Summit](https://www.chatbotsummit.com/virtualvegas) |
-| 5/13-14 | $0   | [VMWare Carbon Black Connect](https://www.carbonblack.com/connect20/) |
 | 5/14-15 | $0   | [Red Hat Security Symposium](https://redhat.brighttalk.live/summit/4710-security-symposium/) |
 | 5/28    | $0   | [DockerCon](https://www.docker.com/dockercon/)     |
 | 6/2-3   | $0   | [Cisco Live](https://www.ciscolive.com/us.html)    |
@@ -18,7 +14,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 6/17-18 | $0   | [VeeamON](https://www.veeam.com/veeamon)           |
 | 6/22-24 | $0   | [ISC High Performance](https://www.isc-hpc.com/)   |
 | 6/22-24 | $0   | [HashiConf Digital](https://hashiconf.com/digital/)|
-
+| 10/13-14 | $0  | [AnsibleFest](https://www.ansible.com/ansiblefest) |
 ## Courses and training
 * [Elastic](https://training.elastic.co/learn-from-home)
 * [IBM](https://www.ibm.com/blogs/ibm-training/free-training-to-update-skills/)
@@ -27,7 +23,6 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Events still in planning
 - [EclipseCon](https://blogs.eclipse.org/post/paul-white/eclipsecon-2020-be-held-virtual-event)
 - [psconf.eu](https://powershell.one/psconfeu/psconf.eu-2020/about)
-- [PyCon](https://us.pycon.org/2020/online/)
 
 ## Resources
 - Curated conference list - https://www.techmeme.com/events
@@ -35,7 +30,12 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Past events
 | Dates   | Cost | Event Name & URL |
 | ------- | ---- | ---------------- |
+| 4/15    | $0   | [PyCon](https://us.pycon.org/2020/online/)         |
 | 4/23    | $0   | [Elastic{ON} Tour Americas East](https://www.elastic.co/elasticon/tour/raleigh) |
 | 4/28-29 | $0   | [Red Hat Summit](https://www.redhat.com/en/summit) |
 | 5/1     | $0   | [DerpCon](https://derpcon.io/)                     |
 | 5/6     | $0   | [GitHub Satellite](https://githubsatellite.com/)   |
+| 5/12    | $19  | [Open Source 101](https://opensource101.com/)      |
+| 5/12-14 | $0   | [RedisConf20](https://events.redislabs.com/redisconf20/) |
+| 5/13-14 | $0   | [Chatbot Summit](https://www.chatbotsummit.com/virtualvegas) |
+| 5/13-14 | $0   | [VMWare Carbon Black Connect](https://www.carbonblack.com/connect20/) |
