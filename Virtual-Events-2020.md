@@ -14,6 +14,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 6/2-3   | $0   | [Cisco Live](https://www.ciscolive.com/us.html)    |
 | 6/8-12  | $0   | [WIT Connect](https://womenimpacttech.com/wit-connect) |
 | 6/9-10  | $0   | [MongoDB World](https://www.mongodb.com/world)     |
+| 6/15-19 | $0   | [PLDI](https://conf.researchr.org/home/pldi-2020/) |
 | 6/17-18 | $0   | [VeeamON](https://www.veeam.com/veeamon)           |
 | 6/22-24 | $0   | [ISC High Performance](https://www.isc-hpc.com/)   |
 | 6/22-24 | $0   | [HashiConf Digital](https://hashiconf.com/digital/)|
