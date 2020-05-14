@@ -6,6 +6,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | Dates   | Cost | Event Name & URL |
 | ------- | ---- | ---------------- |
 | 5/14-15 | $0   | [Red Hat Security Symposium](https://redhat.brighttalk.live/summit/4710-security-symposium/) |
+| 5/19-20 | $0   | [Microsoft Build](https://mybuild.microsoft.com/)  |
 | 5/19-22 | $0   | [Oracle Developer Tools](https://www.odtug.com/page/odtug-learn-from-home-series) |
 | 5/28    | $0   | [DockerCon](https://www.docker.com/dockercon/)     |
 | 6/2-3   | $0   | [Cisco Live](https://www.ciscolive.com/us.html)    |
@@ -15,6 +16,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 6/17-18 | $0   | [VeeamON](https://www.veeam.com/veeamon)           |
 | 6/22-24 | $0   | [ISC High Performance](https://www.isc-hpc.com/)   |
 | 6/22-24 | $0   | [HashiConf Digital](https://hashiconf.com/digital/)|
+| 9/24-25 | $0   | [DevConf.US](https://www.devconf.info/us/)         |
 | 10/13-14 | $0  | [AnsibleFest](https://www.ansible.com/ansiblefest) |
 
 ## Courses and training
