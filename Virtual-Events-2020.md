@@ -5,7 +5,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Scheduled events
 | Dates   | Cost | Event Name & URL |
 | ------- | ---- | ---------------- |
-| 5/28    | $0   | [DockerCon](https://www.docker.com/dockercon/)     |
+| 6/1-3   | $30  | [ACM SigArch](https://iscaconf.org/isca2020/)      |
 | 6/2-3   | $0   | [Cisco Live](https://www.ciscolive.com/us.html)    |
 | 6/8-12  | $0   | [WIT Connect](https://womenimpacttech.com/wit-connect) |
 | 6/9-10  | $0   | [MongoDB World](https://www.mongodb.com/world)     |
@@ -43,3 +43,4 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 5/14-15 | $0   | [Red Hat Security Symposium](https://redhat.brighttalk.live/summit/4710-security-symposium/) |
 | 5/19-20 | $0   | [Microsoft Build](https://mybuild.microsoft.com/)  |
 | 5/19-22 | $0   | [Oracle Developer Tools](https://www.odtug.com/page/odtug-learn-from-home-series) |
+| 5/28    | $0   | [DockerCon](https://www.docker.com/dockercon/)     |
