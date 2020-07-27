@@ -5,7 +5,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Scheduled events
 | Dates   | Cost | Event Name & URL |
 | ------- | ---- | ---------------- |
-| 7/27-31 | $0   | [JuliaCon](https://live.juliacon.org/live)         }
+| 7/27-31 | $0   | [JuliaCon](https://live.juliacon.org/live)         |
 | 9/24-25 | $0   | [DevConf.US](https://www.devconf.info/us/)         |
 | 10/13-14 | $0  | [AnsibleFest](https://www.ansible.com/ansiblefest) |
 | 10/19-22 | ??  | [EclipseCon](https://www.eclipsecon.org/2020)      |
