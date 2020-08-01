@@ -5,7 +5,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Scheduled events
 | Dates     | Cost | Event Name & URL |
 | --------- | ---- | ---------------- |
-| 7/27-31   | $0   | [JuliaCon](https://live.juliacon.org/live)         |
+| 8/6-9     | $0   | [DEFCON28](https://defcon.org/)                    |
 | 9/16-10/7 | $0   | [CISA National Cybersecurity Summit](https://www.cisa.gov/cybersummit2020) |
 | 9/24-25   | $0   | [DevConf.US](https://www.devconf.info/us/)         |
 | 9/29-10/1 | $0+  | [ApacheCon North America](https://www.apachecon.com/acna2020/) |
@@ -46,3 +46,4 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 6/17-18 | $0   | [VeeamON](https://www.veeam.com/veeamon)           |
 | 6/22-24 | $0   | [ISC High Performance](https://www.isc-hpc.com/)   |
 | 6/22-24 | $0   | [HashiConf Digital](https://hashiconf.com/digital/)|
+| 7/27-31   | $0   | [JuliaCon](https://live.juliacon.org/live)         |
