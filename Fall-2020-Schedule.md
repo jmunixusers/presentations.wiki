@@ -3,11 +3,12 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 8/26    | Classes begin                 |             |            |
-| 9/2     |                               |             |            |
+| 9/2     | Hold for CS Club Mixer        |             |            |
 | 9/9     |                               |             |            |
 | 9/16    |                               |             |            |
 | 9/23    |                               |             |            |
 | 9/30    |                               |             |            |
+| _Do not attempt in-person meetings before here_
 | 10/7    |                               |             |            |
 | 10/14   |                               |             |            |
 | 10/21   | Fall break                    |             |            |
