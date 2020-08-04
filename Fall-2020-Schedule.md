@@ -8,7 +8,7 @@
 | 9/16    |                               |             |            |
 | 9/23    |                               |             |            |
 | 9/30    |                               |             |            |
-| _Do not attempt in-person meetings before here_
+|         | _Do not attempt in-person meetings before here_
 | 10/7    |                               |             |            |
 | 10/14   |                               |             |            |
 | 10/21   | Fall break                    |             |            |
