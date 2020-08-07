@@ -6,6 +6,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | Dates     | Cost | Event Name & URL |
 | --------- | ---- | ---------------- |
 | 8/6-9     | $0   | [DEFCON28](https://defcon.org/)                    |
+| 8/7-9     | $0   | [Nest with Fedora](https://hopin.to/events/nest-with-fedora)   |
 | 9/16-10/7 | $0   | [CISA National Cybersecurity Summit](https://www.cisa.gov/cybersummit2020) |
 | 9/24-25   | $0   | [DevConf.US](https://www.devconf.info/us/)         |
 | 9/29-10/1 | $0+  | [ApacheCon North America](https://www.apachecon.com/acna2020/) |
