@@ -3,7 +3,8 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 8/26    | Classes begin                 |             |            |
-| 9/2     | Hold for CS Club Mixer        |             |            |
+| 8/31 -  | Hold for CS Club Mixer,       |             |            |
+| 9/4     | Student Org Night, drop-in InstallFest |    |            |
 | 9/9     |                               |             |            |
 | 9/16    |                               |             |            |
 | 9/23    |                               |             |            |
