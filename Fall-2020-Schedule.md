@@ -6,7 +6,7 @@ _This is all tentative, right up until it isn't_
 |---------|-------------------------------|-------------|------------|
 | 8/26    | Classes begin                 |             |            |
 | 9/2     | CS Club Mixer                 |             |            |
-| 9/9     | Command line                  | Ryan        | 18         |
+| 9/9     | Command line                  | Ryan        | 19         |
 | 9/16    | Git 101                       | Ripley      |            |
 | 9/23    | Git 201                       | Ripley      |            |
 | 9/30    | Debugging (gdb/Eclipse)       | Lam         |            |
