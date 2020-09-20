@@ -5,8 +5,6 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Scheduled events
 | Dates     | Cost | Event Name & URL |
 | --------- | ---- | ---------------- |
-| 9/15      | $0   | [DevNation Day](https://developers.redhat.com/devnation/devnationday)      |
-| 9/16-10/7 | $0   | [CISA National Cybersecurity Summit](https://www.cisa.gov/cybersummit2020) |
 | 9/24-25   | $0   | [DevConf.US](https://www.devconf.info/us/)         |
 | 9/29-10/1 | $0+  | [ApacheCon North America](https://www.apachecon.com/acna2020/) |
 | 10/13-14  | $0   | [AnsibleFest](https://www.ansible.com/ansiblefest) |
@@ -51,3 +49,5 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 7/27-31   | $0   | [JuliaCon](https://live.juliacon.org/live)         |
 | 8/6-9     | $0   | [DEFCON28](https://defcon.org/)                    |
 | 8/7-9     | $0   | [Nest with Fedora](https://hopin.to/events/nest-with-fedora)   |
+| 9/15      | $0   | [DevNation Day](https://developers.redhat.com/devnation/devnationday)      |
+| 9/16-10/7 | $0   | [CISA National Cybersecurity Summit](https://www.cisa.gov/cybersummit2020) |
