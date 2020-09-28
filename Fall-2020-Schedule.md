@@ -10,14 +10,14 @@ _This is all tentative, right up until it isn't_
 | 9/16    | Git 101                       | Ripley      | 16         |
 | 9/23    | Git 201                       | Ripley      | 12         |
 | 9/30    | Debugging (gdb/Eclipse)       | Lam         |            |
-| 10/7    | Internship panel              |             |            |
+| 10/7    | Git 301                       | Ripley      |            |
 | 10/14   |                               |             |            |
-| 10/21   | Fall break                    |             |            |
+| 10/21   |                               |             |            |
 | 10/28   |                               |             |            |
 | 11/4    |                               |             |            |
 | 11/11   |                               |             |            |
 | 11/18   |                               |             |            |
 | 11/25   | Thanksgiving                  |             |            |
 | 12/2    |                               |             |            |
-| 12/9    |                               |             |            |
+| 12/9    | Taco Bell?                    |             |            |
 | 12/16   | Finals                        |             |            |
