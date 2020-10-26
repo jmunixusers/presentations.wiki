@@ -2,7 +2,7 @@ Welcome to the presentations wiki! Semester calendars are available below to see
 
 Current:
 * [[Fall 2020 Schedule]]
-* [[Virtual Events 2020]]
+* [[COVID Virtual Events]]
 
 Archive:
 * [[Spring 2020 Schedule]]
