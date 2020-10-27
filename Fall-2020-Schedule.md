@@ -12,7 +12,7 @@ _This is all tentative, right up until it isn't_
 | 9/30    | Debugging (gdb/lldb)          | Lam         | 12         |
 | 10/7    | Git 301                       | Ripley      | 14         |
 | 10/14   | Text editors                  | Seth        | 14         |
-| 10/21   | Open-source licensing         |             | 11         |
+| 10/21   | Open-source licensing         |             | 12         |
 | 10/28   | Lightning talks               |             |            |
 | 11/4    |                               |             |            |
 | 11/11   |                               |             |            |
