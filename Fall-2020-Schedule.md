@@ -13,7 +13,7 @@ _This is all tentative, right up until it isn't_
 | 10/7    | Git 301                       | Ripley      | 14         |
 | 10/14   | Text editors                  | Seth        | 14         |
 | 10/21   | Open-source licensing         |             | 12         |
-| 10/28   | Lightning talks               |             |            |
+| 10/28   | Lightning talks               |             | 14         |
 | 11/4    |                               |             |            |
 | 11/11   |                               |             |            |
 | 11/18   |                               |             |            |
