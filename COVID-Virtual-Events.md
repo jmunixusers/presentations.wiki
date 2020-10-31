@@ -6,6 +6,7 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | Dates     | Cost | Event Name & URL |
 | --------- | ---- | ---------------- |
 | 11/5      | $0   | [Go Day](https://opensourcelive.withgoogle.com/events/go) |
+| 11/30-12/18 | $0 | [AWS re:Invent](https://reinvent.awsevents.com/)   |
 | 12/8-10   | $0   | [GitHub Universe](https://githubuniverse.com/)     |
 | 2/18-20   | $0   | [DevConf.CZ](https://www.devconf.info/cz/)         |
 
