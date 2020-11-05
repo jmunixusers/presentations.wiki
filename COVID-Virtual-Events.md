@@ -5,7 +5,6 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 ## Scheduled events
 | Dates     | Cost | Event Name & URL |
 | --------- | ---- | ---------------- |
-| 11/5      | $0   | [Go Day](https://opensourcelive.withgoogle.com/events/go) |
 | 11/13     | $0   | [NANOG U - Careers](https://www.nanog.org/meetings/nanog-u-webinars/) |
 | 11/30-12/18 | $0 | [AWS re:Invent](https://reinvent.awsevents.com/)   |
 | 12/8-10   | $0   | [GitHub Universe](https://githubuniverse.com/)     |
@@ -59,3 +58,5 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 10/19-20  | $0   | [All Things Open](https://2020.allthingsopen.org/) |
 | 10/19-22  | $0   | [EclipseCon](https://www.eclipsecon.org/2020)      |
 | 10/19-23  | $0   | [Stanford Cyberfest](cyberfest.stanford.edu )      |
+| 11/2      | $0   | [JDConf](https://www.youtube.com/watch?v=FPvqTu9OfW0&list=PLlrxD0HtieHgF2N8FCpTVSrWLu2XarkSz) |
+| 11/5      | $0   | [Go Day](https://opensourcelive.withgoogle.com/events/go) |
