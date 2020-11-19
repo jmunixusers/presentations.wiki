@@ -16,7 +16,7 @@ _This is all tentative, right up until it isn't_
 | 10/28   | Lightning talks               |             | 14         |
 | 11/4    | Election debrief / databases  | Ripley      | 10         |
 | 11/11   | VS Code / hangout             |             |  9         |
-| 11/18   |                               |             |            |
+| 11/18   | Hangout                       |             |  9         |
 | 11/25   | Thanksgiving                  |             |            |
 | 12/2    |                               |             |            |
 | 12/9    | Taco Bell?                    |             |            |
