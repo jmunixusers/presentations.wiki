@@ -18,6 +18,6 @@ _This is all tentative, right up until it isn't_
 | 11/11   | VS Code / hangout             |             |  9         |
 | 11/18   | Hangout                       |             |  9         |
 | 11/25   | Thanksgiving                  |             |            |
-| 12/2    |                               |             |            |
+| 12/2    | Hangout                       |             |  7         |
 | 12/9    | Taco Bell?                    |             |            |
 | 12/16   | Finals                        |             |            |
