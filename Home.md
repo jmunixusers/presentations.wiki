@@ -1,10 +1,11 @@
 Welcome to the presentations wiki! Semester calendars are available below to see what meetings are coming up, or what we've done in years past.
 
 Current:
-* [[Fall 2020 Schedule]]
+* [[Spring 2021 Schedule]]
 * [[COVID Virtual Events]]
 
 Archive:
+* [[Fall 2020 Schedule]]
 * [[Spring 2020 Schedule]]
 * [[Fall 2019 Schedule]]
 * [[Spring 2019 Schedule]]
