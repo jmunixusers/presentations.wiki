@@ -20,4 +20,4 @@ _This is all tentative, right up until it isn't_
 | 11/25   | Thanksgiving                  |             |            |
 | 12/2    | Hangout                       |             |  7         |
 | 12/9    | Hangout                       |             |  5         |
-| 12/16   | Finals                        |             |            |
+| 12/16   | Finals                        |             |  8         |
