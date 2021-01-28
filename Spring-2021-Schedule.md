@@ -3,7 +3,7 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 1/20    | Hangout                       |             | 6          |
-| 1/27    | CS Night                      |             |            |
+| 1/27    | CS Night                      |             | 24         |
 | 2/3     | LaTeX                         |             |            |
 | 2/10    | Lightning Talk                |             |            |
 | 2/17    | Break day 1 / Hangout         |             |            |
