@@ -5,7 +5,7 @@
 | 1/20    | Hangout                       |             | 6          |
 | 1/27    | CS Night                      |             | 24         |
 | 2/3     | LaTeX                         |             | 9          |
-| 2/10    | Lightning Talk                |             |            |
+| 2/10    | Lightning Talk                |             | 11         |
 | 2/17    | Break day 1 / Hangout         |             |            |
 | 2/24    |                               |             |            |
 | 3/3     |                               |             |            |
