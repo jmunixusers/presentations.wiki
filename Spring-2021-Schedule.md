@@ -13,7 +13,7 @@
 | 3/17    | Terminal (Fish/ZSH/TMUX)      |             |            |
 | 3/24    | Possibly Mark?                |             |            |
 | 3/31    | Kyle Pt 2                     |             |            |
-| 4/7     |                               |             |            |
+| 4/7     | Break day 3 eve               |             |            |
 | 4/14    |                               |             |            |
 | 4/21    |                               |             |            |
 | 4/28    |                               |             |            |
