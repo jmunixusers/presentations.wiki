@@ -6,7 +6,7 @@
 | 1/27    | CS Night                      |             | 24         |
 | 2/3     | LaTeX                         | Lam         | 9          |
 | 2/10    | Lightning Talks               |             | 11         |
-| 2/17    | Break day 1 / Hangout         |             |            |
+| 2/17    | Break day 1                   |             |            |
 | 2/24    | AWS Intro                     | Kyle        | 15         |
 | 3/3     | Powershell                    | McGloin     | 15         |
 | 3/10    | Brightspot                    | Cameron     |            |
