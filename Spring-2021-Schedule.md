@@ -9,7 +9,7 @@
 | 2/17    | Break day 1                   |             |            |
 | 2/24    | AWS Intro                     | Kyle        | 15         |
 | 3/3     | Powershell                    | McGloin     | 15         |
-| 3/10    | Brightspot                    | Cameron     |            |
+| 3/10    | Brightspot                    | Cameron     | 12         |
 | 3/17    | Terminal (Fish/ZSH/TMUX)      |             |            |
 | 3/24    | Possibly Mark?                |             |            |
 | 3/31    | Kyle Pt 2                     |             |            |
