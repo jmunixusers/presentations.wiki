@@ -11,10 +11,10 @@
 | 3/3     | Powershell                    | McGloin     | 15         |
 | 3/10    | Brightspot                    | Cameron     | 12         |
 | 3/17    | Terminal (Fish/ZSH/TMUX)      |             |            |
-| 3/24    |                               |             |            |
-| 3/31    | Kyle Pt 2                     |             |            |
+| 3/24    | AWS Part 2                    | Kyle        |            |
+| 3/31    |                               |             |            |
 | 4/7     | Break day 3 eve               |             |            |
-| 4/14    | NodeJS                        | Mark        |            |
-| 4/21    | DigitalOcean                  | Mark        |            |
+| 4/14    | NodeJS + Docker               | Mark        |            |
+| 4/21    | DigitalOcean GitOps           | Mark        |            |
 | 4/28    |                               |             |            |
 | 5/5     | Finals                        |             |            |
