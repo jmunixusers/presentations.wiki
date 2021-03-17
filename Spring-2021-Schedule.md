@@ -10,7 +10,7 @@
 | 2/24    | AWS Intro                     | Kyle        | 15         |
 | 3/3     | Powershell                    | McGloin     | 15         |
 | 3/10    | Brightspot                    | Cameron     | 12         |
-| 3/17    | Terminal (Fish/ZSH/TMUX)      |             |            |
+| 3/17    | Terminal (Fish/ZSH/TMUX)      |Ryan/Lam/Kyle| 12         |
 | 3/24    | AWS Part 2                    | Kyle        |            |
 | 3/31    |                               |             |            |
 | 4/7     | Break day 3 eve               |             |            |
