@@ -11,7 +11,7 @@
 | 3/3     | Powershell                    | McGloin     | 15         |
 | 3/10    | Brightspot                    | Cameron     | 12         |
 | 3/17    | Terminal (Fish/ZSH/TMUX)      |Ryan/Lam/Kyle| 12         |
-| 3/24    | AWS Part 2                    | Kyle        |            |
+| 3/24    | AWS Part 2                    | Kyle        | 16         |
 | 3/31    |                               |             |            |
 | 4/7     | Break day 3 eve               |             |            |
 | 4/14    | NodeJS + Docker               | Mark        |            |
