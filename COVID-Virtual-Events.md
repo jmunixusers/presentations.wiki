@@ -1,12 +1,4 @@
-#  Upcoming virtual tech events
-
-Many technology conferences have gone online in 2020 and reduced or eliminated the attendance fees. Please add such events that may be of interest to UUG members below (sorted by start date).
-
-## Scheduled events
-| Dates     | Cost | Event Name & URL |
-| --------- | ---- | ---------------- |
-| 2/18-20   | $0   | [DevConf.CZ](https://www.devconf.info/cz/)         |
-| 2/26      | $0   | [NANOG U - BGP](https://www.nanog.org/meetings/nanog-u-webinars/) |
+#  Virtual tech events
 
 ## Courses and training
 * [Elastic](https://training.elastic.co/learn-from-home)
@@ -60,3 +52,5 @@ Many technology conferences have gone online in 2020 and reduced or eliminated t
 | 11/30-12/18 | $0 | [AWS re:Invent](https://reinvent.awsevents.com/)   |
 | 12/8-10   | $0   | [GitHub Universe](https://githubuniverse.com/)     |
 | 1/22      | $0   | [NANOG U - DNS](https://www.nanog.org/meetings/nanog-u-webinars/) |
+| 2/18-20   | $0   | [DevConf.CZ](https://www.devconf.info/cz/)         |
+| 2/26      | $0   | [NANOG U - BGP](https://www.nanog.org/meetings/nanog-u-webinars/) |
