@@ -12,7 +12,7 @@
 | 3/10    | Life at Brightspot            | Cameron     | 12         |
 | 3/17    | Terminal (Fish/ZSH/TMUX)      |Ryan/Lam/Kyle| 12         |
 | 3/24    | AWS Part 2                    | Kyle        | 17         |
-| 3/31    | Life at SWIFT                 | Richard     |            |
+| 3/31    | Life at SWIFT                 | Richard     | 12         |
 | 4/7     | Break day 3 eve               |             |            |
 | 4/14    | NodeJS + Docker               | Mark        |            |
 | 4/21    | DigitalOcean GitOps           | Mark        |            |
