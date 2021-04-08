@@ -13,8 +13,8 @@
 | 3/17    | Terminal (Fish/ZSH/TMUX)      |Ryan/Lam/Kyle| 12         |
 | 3/24    | AWS Part 2                    | Kyle        | 17         |
 | 3/31    | Life at SWIFT                 | Richard     | 12         |
-| 4/7     | Break day 3 eve               |             |            |
-| 4/14    | NodeJS + Docker               | Mark        |            |
+| 4/7     | Break day picnic              |             |  8         |
+| 4/14    | NodeJS                        | Mark        |            |
 | 4/21    | DigitalOcean GitOps           | Mark        |            |
 | 4/28    |                               |             |            |
 | 5/5     | Finals                        |             |            |
