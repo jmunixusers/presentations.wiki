@@ -14,7 +14,7 @@
 | 3/24    | AWS Part 2                    | Kyle        | 17         |
 | 3/31    | Life at SWIFT                 | Richard     | 12         |
 | 4/7     | Break day picnic              |             |  8         |
-| 4/14    | [NodeJS](https://gist.github.com/funkybunch/40aedadf625003c540e3ae7f536b4f02) | Mark        | 10         |
-| 4/21    | DigitalOcean GitOps           | Mark        |            |
+| 4/14    | NodeJS                        | Mark        | 10         |
+| 4/21    | DigitalOcean GitOps           | Mark        | 12         |
 | 4/28    |                               |             |            |
 | 5/5     | Finals                        |             |            |
