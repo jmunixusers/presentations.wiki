@@ -3,9 +3,10 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 8/25    |                               |             |            |
-| 9/1     |                               |             |            |
-| 9/8     |                               |             |            |
-| 9/15    |                               |             |            |
+| 8/27    | Student Org Night @ Hillside  |             |            |
+| 9/1     | Hold for CS Org Night         |             |            |
+| 9/8     | InstallFest                   |             |            |
+| 9/15    | Command Line                  |             |            |
 | 9/22    |                               |             |            |
 | 9/29    |                               |             |            |
 | 10/6    |                               |             |            |
