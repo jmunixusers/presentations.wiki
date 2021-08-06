@@ -5,12 +5,12 @@
 | 8/25    |                               |             |            |
 | 8/27    | Student Org Night @ Hillside  |             |            |
 | 9/1     | Hold for CS Org Night         |             |            |
-| 9/8     | InstallFest                   |             |            |
-| 9/15    | Command Line                  |             |            |
+| 9/8     | InstallFest / CLI preview     |             |            |
+| 9/15    | CLI continued / git intro     |             |            |
 | 9/22    |                               |             |            |
 | 9/29    |                               |             |            |
-| 10/6    |                 (Ripley away) |             |            |
-| 10/13   |                               |             |            |
+| 10/6    | gdb?            (Ripley away) |             |            |
+| 10/13   | gdb?                          |             |            |
 | 10/20   | Fall Break Eve                |             |            |
 | 10/27   |                               |             |            |
 | 11/3    |                               |             |            |
