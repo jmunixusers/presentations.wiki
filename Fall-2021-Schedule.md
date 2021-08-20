@@ -6,7 +6,7 @@
 | 8/27    | Student Org Night @ Hillside  |             |            |
 | 9/1     | Hold for CS Org Night         |             |            |
 | 9/8     | InstallFest / CLI preview     |             |            |
-| 9/15    | CLI continued / git intro     |             |            |
+| 9/15    | CLI continued / git intro / EDC visit |         |            |
 | 9/22    |                               |             |            |
 | 9/29    |                               |             |            |
 | 10/6    | gdb?            (Ripley away) |             |            |
