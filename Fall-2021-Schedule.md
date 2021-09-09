@@ -3,8 +3,8 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 8/25    |                               |             |            |
-| 8/27    | Student Org Night @ Hillside  |             |            |
-| 9/1     | Hold for CS Org Night         |             |            |
+| 8/27    | Student Org Night             |             |            |
+| 9/2     | CS Freshman Night             |             |            |
 | 9/8     | InstallFest                   |             | 12         |
 | 9/15    | EDC visit / OSCAL             | Kyle / Zach |            |
 | 9/22    | CLI / git intro               | Ryan        |            |
