@@ -6,7 +6,7 @@
 | 8/27    | Student Org Night             |             |            |
 | 9/2     | CS Freshman Night             |             |            |
 | 9/8     | InstallFest                   |             | 12         |
-| 9/15    | EDC visit / OSCAL             | Kyle / Zach |            |
+| 9/15    | EDC visit / OSCAL             | Kyle / Zach | 17         |
 | 9/22    | CLI / git intro               | Ryan        |            |
 | 9/29    |                               |             |            |
 | 10/6    | gdb?            (Ripley away) |             |            |
