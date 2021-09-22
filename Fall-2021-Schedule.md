@@ -7,7 +7,7 @@
 | 9/2     | CS Freshman Night             |             |            |
 | 9/8     | InstallFest                   |             | 12         |
 | 9/15    | EDC visit / OSCAL             | Kyle / Zach | 19         |
-| 9/22    | CLI                           | Ryan        | 18         |
+| 9/22    | CLI /vim                      | Ryan        | 19         |
 | 9/29    | git intro                     | Ripley      |            |
 | 10/6    | gdb?            (Ripley away) | Lam         |            |
 | 10/13   | git continued                 | Ripley      |            |
