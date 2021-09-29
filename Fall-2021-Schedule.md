@@ -9,14 +9,14 @@
 | 9/15    | EDC visit / OSCAL             | Kyle / Zach | 19         |
 | 9/22    | CLI /vim                      | Ryan        | 20         |
 | 9/29    | git intro                     | Ripley      |            |
-| 10/6    | gdb?            (Ripley away) | Lam         |            |
-| 10/13   | git continued                 | Ripley      |            |
+| 10/6    | gdb             (Ripley away) | Lam         |            |
+| 10/13   | git 201                       | Ripley      |            |
 | 10/20   | Fall Break Eve                |             |            |
-| 10/27   |                               |             |            |
+| 10/27   | git 301                       | Ripley      |            |
 | 11/3    |                               |             |            |
 | 11/10   |                               |             |            |
 | 11/17   |                               |             |            |
 | 11/24   | Thanksgiving                  |             |            |
-| 12/1    |                               |             |            |
+| 12/1    | Lightning talks               |             |            |
 | 12/8    | Dinner                        |             |            |
 | 12/15   | Finals                        |             |            |
