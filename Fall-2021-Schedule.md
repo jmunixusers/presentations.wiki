@@ -9,7 +9,7 @@
 | 9/15    | EDC visit / OSCAL             | Kyle / Zach | 19         |
 | 9/22    | CLI /vim                      | Ryan        | 20         |
 | 9/29    | git intro                     | Ripley      | 12         |
-| 10/6    | gdb             (Ripley away) | Lam         |            |
+| 10/6    | gdb             (Ripley away) | Lam         | 12         |
 | 10/13   | git 201                       | Ripley      |            |
 | 10/20   | Fall Break Eve                |             |            |
 | 10/27   | git 301                       | Ripley      |            |
