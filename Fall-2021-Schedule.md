@@ -15,8 +15,12 @@
 | 10/27   | git 301                       | Ripley      |            |
 | 11/3    |                               |             |            |
 | 11/10   |                               |             |            |
-| 11/17   |                               |             |            |
+| 11/17   |                    (Lam away) |             |            |
 | 11/24   | Thanksgiving                  |             |            |
 | 12/1    | Lightning talks               |             |            |
 | 12/8    | Dinner                        |             |            |
 | 12/15   | Finals                        |             |            |
+
+### Wishlist
+- fish
+- Docker
