@@ -13,7 +13,7 @@
 | 10/13   | git 201                       | Ripley      | 12         |
 | 10/20   | Fall Break Eve                |             |            |
 | 10/27   | git 301                       | Ripley      | 11         |
-| 11/3    | Docker                        | Ryan        |            |
+| 11/3    | Docker                        | Ryan        | 10         |
 | 11/10   |                               |             |            |
 | 11/17   |                    (Lam away) |             |            |
 | 11/24   | Thanksgiving                  |             |            |
