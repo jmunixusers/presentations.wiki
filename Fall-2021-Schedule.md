@@ -15,7 +15,7 @@
 | 10/27   | git 301                       | Ripley      | 11         |
 | 11/3    | Docker                        | Ryan        | 10         |
 | 11/10   | Desktop Experiences           | Ryan/Gabe/Zach/Lam | 11         |
-| 11/17   |                    (Lam away) |             |            |
+| 11/17   | Jalisco                       |             | 13         |
 | 11/24   | Thanksgiving                  |             |            |
 | 12/1    | Lightning talks               |             |            |
 | 12/8    | Dinner                        |             |            |
