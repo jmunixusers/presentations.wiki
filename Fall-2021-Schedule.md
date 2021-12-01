@@ -17,7 +17,7 @@
 | 11/10   | Desktop Experiences           | Ryan/Gabe/Zach/Lam | 11         |
 | 11/17   | Jalisco                       |             | 13         |
 | 11/24   | Thanksgiving                  |             |            |
-| 12/1    | Lightning talks               |             |            |
+| 12/1    | Lightning talks               |             | 17         |
 | 12/8    | Dinner                        |             |            |
 | 12/15   | Finals                        |             |            |
 
