@@ -1,21 +1,21 @@
 ## Semester Calendar
 
-| Date    | Event                         | Presenter   | Attendance |
-|---------|-------------------------------|-------------|------------|
-| 1/19    |                               |             |            |
-| 1/26    |                               |             |            |
-| 2/2     | Code (& CS Club Night)        | Zach/Ryan   |            |
-| 2/9     | Intern panel                  | Ryan/Cole   |            |
-| 2/16    | Distros                       | Ryan        |            |
-| 2/23    | Advanced CLI                  | Brad        |            |
-| 3/2     | Lightning talks (Round I)     | Ripley      |            |
-| 3/9     | Mid-point dinner              |             |            |
-| 3/16    | SPRING BREAK                  |             |            |
-| 3/23    | Networking                    | Ripley/Cole |            |
-| 3/30    | TBD                           |             |            |
-| 4/6     | TBD                           |             |            |
-| 4/13    | TBD                           |             |            |
-| 4/20    | TBD                           |             |            |
-| 4/27    | Lightning talks (Round II)    |             |            |
-| 5/4     | Send-off dinner               |             |            |
-| 5/11    | EXAMS                         |             |            |
+| Date    | Event                         | Presenter        | Attendance |
+|---------|-------------------------------|------------------|------------|
+| 1/19    |                               |                  |            |
+| 1/26    |                               |                  |            |
+| 2/2     | Code (& CS Club Night)        | Zach/Ryan/Cole   |            |
+| 2/9     | Intern panel                  | Ryan/Carley      |            |
+| 2/16    | Distros                       | Ryan/Zach        |            |
+| 2/23    | Advanced CLI                  | Brad             |            |
+| 3/2     | Lightning talks (Round I)     | Ripley           |            |
+| 3/9     | Mid-point dinner              |                  |            |
+| 3/16    | SPRING BREAK                  |                  |            |
+| 3/23    | Networking                    | Ripley/Cole      |            |
+| 3/30    | TBD                           |                  |            |
+| 4/6     | TBD                           |                  |            |
+| 4/13    | TBD                           |                  |            |
+| 4/20    | TBD                           |                  |            |
+| 4/27    | Lightning talks (Round II)    |                  |            |
+| 5/4     | Send-off dinner               |                  |            |
+| 5/11    | EXAMS                         |                  |            |
