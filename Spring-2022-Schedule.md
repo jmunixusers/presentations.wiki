@@ -5,7 +5,7 @@
 | 1/19    |                               |                  |            |
 | 1/26    |                               |                  |            |
 | 2/2     | Code                          | Zach/Ryan/Cole   | 17         |
-| 2/9     | Intern panel                  | Ryan/Carley      |            |
+| 2/9     | Intern panel                  | Ryan/Carley      | 24         |
 | 2/16    | Distros                       | Ryan/Zach        |            |
 | 2/23    | Advanced CLI                  | Brad             |            |
 | 3/2     | Lightning talks (Round I)     | Ripley           |            |
