@@ -4,7 +4,7 @@
 |---------|-------------------------------|------------------|------------|
 | 1/19    |                               |                  |            |
 | 1/26    |                               |                  |            |
-| 2/2     | Code                          | Zach/Ryan/Cole   | 17         |
+| 2/2     | VS Code + ssh                 | Zach/Ryan/Cole   | 17         |
 | 2/9     | Intern panel                  | Ryan/Carley      | 24         |
 | 2/16    | Distros                       | Ryan/Zach        | 20         |
 | 2/23    | Advanced CLI                  | Brad             |            |
