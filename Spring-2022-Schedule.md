@@ -7,7 +7,7 @@
 | 2/2     | VS Code + ssh                 | Zach/Ryan/Cole   | 17         |
 | 2/9     | Intern panel                  | Ryan/Carley      | 24         |
 | 2/16    | Distros                       | Ryan/Zach        | 20         |
-| 2/23    | Advanced CLI                  | Brad             |            |
+| 2/23    | Advanced CLI                  | Brad             | 18         |
 | 3/2     | Lightning talks (Round I)     | Ripley           |            |
 | 3/9     | Mid-point dinner              |                  |            |
 | 3/16    | SPRING BREAK                  |                  |            |
