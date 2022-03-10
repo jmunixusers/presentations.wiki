@@ -9,12 +9,12 @@
 | 2/16    | Distros                       | Ryan/Zach        | 20         |
 | 2/23    | Advanced CLI                  | Brad             | 18         |
 | 3/2     | Lightning talks (Round I)     | Ripley           | 14         |
-| 3/9     | Mid-point dinner              |                  |            |
+| 3/9     | Mid-point dinner              |                  | 10         |
 | 3/16    | SPRING BREAK                  |                  |            |
 | 3/23    | Networking                    | Ripley/Cole      |            |
-| 3/30    | TBD                           |                  |            |
-| 4/6     | TBD                           |                  |            |
-| 4/13    | TBD                           |                  |            |
+| 3/30    | Containers                    | Ripley           |            |
+| 4/6     | React.JS                      | Martin/Ryan      |            |
+| 4/13    | Kubernetes                    | Ripley           |            |
 | 4/20    | TBD                           |                  |            |
 | 4/27    | Lightning talks (Round II)    |                  |            |
 | 5/4     | Send-off dinner               |                  |            |
