@@ -11,7 +11,7 @@
 | 3/2     | Lightning talks (Round I)     | Ripley           | 14         |
 | 3/9     | Mid-point dinner              |                  | 10         |
 | 3/16    | SPRING BREAK                  |                  |            |
-| 3/23    | Networking                    | Ripley/Cole      |            |
+| 3/23    | Networking                    | Ripley/Cole      | 13         |
 | 3/30    | Containers                    | Ripley           |            |
 | 4/6     | React.JS                      | Martin/Ryan      |            |
 | 4/13    | Kubernetes                    | Ripley           |            |
