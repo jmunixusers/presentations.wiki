@@ -13,7 +13,7 @@
 | 3/16    | SPRING BREAK                  |                  |            |
 | 3/23    | Networking                    | Ripley/Cole      | 13         |
 | 3/30    | Containers                    | Ripley           | 12         |
-| 4/6     | React.JS                      | Ryan             |            |
+| 4/6     | React.JS                      | Ryan             | 14         |
 | 4/13    | Kubernetes                    | Ripley           |            |
 | 4/20    | Lam vs M1                     | Lam              |            |
 | 4/27    | Lightning talks (Round II)    |                  |            |
