@@ -14,7 +14,7 @@
 | 3/23    | Networking                    | Ripley/Cole      | 13         |
 | 3/30    | Containers                    | Ripley           | 12         |
 | 4/6     | React.JS                      | Ryan             | 14         |
-| 4/13    | Kubernetes                    | Ripley           |            |
+| 4/13    | Kubernetes                    | Ripley           | 11         |
 | 4/20    | Lam vs M1                     | Lam              |            |
 | 4/27    | Lightning talks (Round II)    |                  |            |
 | 5/4     | Send-off dinner               |                  |            |
