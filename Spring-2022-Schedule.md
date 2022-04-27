@@ -16,6 +16,6 @@
 | 4/6     | React.JS                      | Ryan             | 14         |
 | 4/13    | Kubernetes                    | Ripley           | 11         |
 | 4/20    | Lam vs M1                     | Lam              | 14         |
-| 4/27    | Lightning talks (Round II)    |                  |            |
+| 4/27    | Lightning talks (Round II)    |                  | 13         |
 | 5/4     | Send-off dinner               |                  |            |
 | 5/11    | EXAMS                         |                  |            |
