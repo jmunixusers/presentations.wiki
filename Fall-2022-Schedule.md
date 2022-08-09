@@ -5,7 +5,10 @@
 | 8/24    | Classes start                 |             |            |
 | 8/26    | Student Org Night             |             |            |
 | ??      | CS Freshman Night             |             |            |
+| ??      | CS Sophomore Night            |             |            |
+| ??      | CS Transfer Night             |             |            |
 | 8/31    |                               |             |            |
+| 9/6-13  | (Ripley away)                 |             |            |
 | 9/7     |                               |             |            |
 | 9/14    | (CISE Career Fair)            |             |            |
 | 9/21    |                               |             |            |
