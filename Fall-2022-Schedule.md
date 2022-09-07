@@ -7,7 +7,7 @@
 | 8/31    | Dinner                        |             |            |
 | 9/6-13  | (Ripley away)                 |             |            |
 | 9/7     | VS Code 1                     | Lam         |            |
-| 9/14    | (CISE Career Fair)            |             |            |
+| 9/14    | Easy Dynamics @ 1yr & CLI intro |             |            |
 | 9/19    | CS Freshman Night             |             |            |
 | 9/21    | Git 101                       |             |            |
 | 9/28    | Git 201                       |             |            |
