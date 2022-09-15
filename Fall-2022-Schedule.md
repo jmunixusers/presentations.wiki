@@ -5,9 +5,8 @@
 | 8/24    | Classes start                 |             |            |
 | 8/26    | Student Org Night             |             |            |
 | 8/31    | Dinner                        |             |            |
-| 9/6-13  | (Ripley away)                 |             |            |
 | 9/7     | VS Code 1                     | Lam         | 19         |
-| 9/14    | Easy Dynamics @ 1yr & CLI intro |             |            |
+| 9/14    | Easy Dynamics @ 1yr           | KL/ZT/CD    | 20         |
 | 9/19    | CS Freshman Night             |             |            |
 | 9/21    | Git 101                       |             |            |
 | 9/28    | Git 201                       |             |            |
