@@ -8,7 +8,7 @@
 | 9/7     | VS Code 1                     | Lam         | 19         |
 | 9/14    | Easy Dynamics @ 1yr           | KL/ZT/CD    | 20         |
 | 9/19    | CS Freshman Night             |             |            |
-| 9/21    | Git 101                       |             |            |
+| 9/21    | Git 101                       |             | 23         |
 | 9/28    | Git 201                       |             |            |
 | 10/5    | Git 301                       |             |            |
 | 10/12   | Fall Break                    |             |            |
