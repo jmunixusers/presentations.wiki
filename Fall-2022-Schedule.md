@@ -14,11 +14,11 @@
 | 10/12   | Fall Break                    |             |            |
 | 10/17   | CS Sophomore Night            |             |            |
 | 10/19   | VS Code 2 / Debugging         | Lam         |            |
-| 10/26   |                               |             |            |
+| 10/26   | vim                           | Dean        |            |
 | 11/2    |                               |             |            |
 | 11/9    |                               |             |            |
 | 11/16   |                               |             |            |
 | 11/23   | Thanksgiving                  |             |            |
-| 11/30   |                               |             |            |
+| 11/30   | Lightning talks               |             |            |
 | 12/7    | Dinner                        |             |            |
 | 12/14   | Finals                        |             |            |
