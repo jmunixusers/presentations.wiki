@@ -14,8 +14,8 @@
 | 10/12   | Fall Break                    |             |            |
 | 10/17   | CS Sophomore Night            |             |            |
 | 10/19   | VS Code 2 / Debugging         | Lam         |            |
-| 10/26   | vim / IntelliJ                | Dean        |            |
-| 11/2    | Discord bots                  |             |            |
+| 10/26   | vim / plugins / IntelliJ      | Dean/Emil/JC|            |
+| 11/2    | Discord bots                  | Aidan       |            |
 | 11/9    | Censorship (switch 10/26 or 11/16) |             |            |
 | 11/16   | Game night                    |             |            |
 | 11/23   | Thanksgiving                  |             |            |
