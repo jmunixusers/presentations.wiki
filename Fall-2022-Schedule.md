@@ -10,7 +10,7 @@
 | 9/19    | CS Freshman Night             |             |            |
 | 9/21    | Git 101                       | Ripley      | 23         |
 | 9/28    | Git 201                       | Ripley      | 17         |
-| 10/5    | Git 301                       | Ripley      |            |
+| 10/5    | Git 301                       | Ripley      | 15         |
 | 10/12   | Fall Break                    |             |            |
 | 10/17   | CS Sophomore Night            |             |            |
 | 10/19   | VS Code 2 / Debugging         | Lam         |            |
