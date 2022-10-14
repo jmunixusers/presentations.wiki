@@ -16,8 +16,8 @@
 | 10/19   | VS Code 2 / Debugging         | Lam         |            |
 | 10/26   | vim / plugins / IntelliJ      | Dean/Emil/JC|            |
 | 11/2    | Discord bots                  | Aidan       |            |
-| 11/9    | Censorship (switch 10/26 or 11/16) |             |            |
-| 11/16   | Game night                    |             |            |
+| 11/9    | Game night                    |             |            |
+| 11/16   | Censorship                    | Seth        |            |
 | 11/23   | Thanksgiving                  |             |            |
 | 11/30   | Lightning talks               |             |            |
 | 12/3    | NSA                           |             |            |
