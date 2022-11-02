@@ -15,7 +15,7 @@
 | 10/17   | CS Sophomore Night            |             |            |
 | 10/19   | VS Code 2 / Debugging         | Lam         | 18         |
 | 10/26   | vim / plugins / IntelliJ      | Dean/Emil/JC| 16         |
-| 11/2    | Discord bots                  | Aidan       |            |
+| 11/2    | Discord bots                  | Aidan       | 12         |
 | 11/9    | Game night                    |             |            |
 | 11/16   | Censorship                    | Seth        |            |
 | 11/23   | Thanksgiving                  |             |            |
