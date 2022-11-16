@@ -17,7 +17,7 @@
 | 10/26   | vim / plugins / IntelliJ      | Dean/Emil/JC| 16         |
 | 11/2    | Discord bots                  | Aidan       | 12         |
 | 11/9    | Game night                    |             | 15         |
-| 11/16   | Censorship                    | Seth        |            |
+| 11/16   | Censorship                    | Seth        | 11         |
 | 11/23   | Thanksgiving                  |             |            |
 | 11/30   | Lightning talks               |             |            |
 | 12/3    | NSA                           |             |            |
