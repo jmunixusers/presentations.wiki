@@ -19,7 +19,7 @@
 | 11/9    | Game night                    |             | 15         |
 | 11/16   | Censorship                    | Seth        | 11         |
 | 11/23   | Thanksgiving                  |             |            |
-| 11/30   | Lightning talks               |             |            |
+| 11/30   | Lightning talks               |             | 11         |
 | 12/3    | NSA                           |             |            |
 | 12/7    | Dinner                        |             |            |
 | 12/14   | Finals                        |             |            |
