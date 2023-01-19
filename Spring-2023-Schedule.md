@@ -2,8 +2,8 @@
 
 | Date    | Event                         | Presenter        | Attendance |
 |---------|-------------------------------|------------------|------------|
-| 1/18    | Welcome back dinner           |                  |            |
-| 1/25    |                               |                  |            |
+| 1/18    | Welcome back dinner           |                  | 8          |
+| 1/25    | Officer planning              |                  |            |
 | 2/1     |                               |                  |            |
 | 2/8     |                               |                  |            |
 | 2/15    |                               |                  |            |
