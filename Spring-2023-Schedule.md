@@ -4,7 +4,7 @@
 |---------|-------------------------------|------------------|------------|
 | 1/18    | Welcome back dinner           |                  | 8          |
 | 1/25    | Officer planning              |                  | 6          |
-| 2/1     | CLI (Dues kickoff)            | Dean & Ripley    |            |
+| 2/1     | CLI (Dues kickoff)            | Dean & Ripley    | 15         |
 | 2/8     | Scripting                     | Ben & Ryan       |            |
 | 2/15    | LaTeX (Dues due)              | Lam              |            |
 | 2/22    | Arduino                       | Dean & Ripley    |            |
