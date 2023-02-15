@@ -6,7 +6,7 @@
 | 1/25    | Officer planning              |                  | 6          |
 | 2/1     | CLI (Dues kickoff)            | Dean & Ripley    | 15         |
 | 2/8     | Scripting                     | Ben & Ryan       | 13         |
-| 2/15    | LaTeX (Dues due)              | Lam              |            |
+| 2/15    | LaTeX (Dues due)              | Lam              | 11         |
 | 2/22    | Arduino                       | Dean & Ripley    |            |
 | 3/1     | Containers & web              | Ben & Ray        |            |
 | 3/8     | Containers & web              | Ben & Ray        |            |
