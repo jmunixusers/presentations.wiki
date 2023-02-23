@@ -26,3 +26,4 @@
 - Databases
 - Distros
 - Networking :(
+- Virtual machines
