@@ -8,7 +8,7 @@
 | 2/8     | Scripting                     | Ben & Ryan       | 13         |
 | 2/15    | LaTeX (Dues due)              | Lam              | 11         |
 | 2/22    | Arduino                       | Dean & Ripley    | 10         |
-| 3/1     | Containers & web              | Ben & Ray        |            |
+| 3/1     | Containers & web              | Ben & Ray        | 12         |
 | 3/8     | Containers & web              | Ben & Ray        |            |
 | 3/15    | SPRING BREAK                  |                  |            |
 | 3/22    | Lightning Talks (Elections?)  |                  |            |
