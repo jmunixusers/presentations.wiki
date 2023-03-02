@@ -12,17 +12,16 @@
 | 3/8     | Containers & web              | Ben & Ray        |            |
 | 3/15    | SPRING BREAK                  |                  |            |
 | 3/22    | Lightning Talks (Elections?)  |                  |            |
-| 3/29    |                               |                  |            |
+| 3/29    | Distros?                      |                  |            |
 | 4/5     |                               |                  |            |
 | 4/12    |                               |                  |            |
-| 4/19    |                               |                  |            |
-| 4/26    |                               |                  |            |
+| 4/19    | Encryption                    | Nick             |            |
+| 4/26    | (Lam away)                    |                  |            |
 | 5/3     | Send-off dinner               |                  |            |
 | 5/8     | EXAMS                         |                  |            |
 
 ## TBD
 - Internship panel
-- Encryption (Nick)
 - Databases
 - Distros
 - Networking :(
