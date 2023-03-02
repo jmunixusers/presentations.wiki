@@ -14,8 +14,8 @@
 | 3/22    | Lightning Talks (Elections?)  |                  |            |
 | 3/29    | Distros?                      |                  |            |
 | 4/5     |                               |                  |            |
-| 4/12    |                               |                  |            |
-| 4/19    | Encryption                    | Nick             |            |
+| 4/12    | Encryption                    | Nick             |            |
+| 4/19    |                               |                  |            |
 | 4/26    | (Lam away)                    |                  |            |
 | 5/3     | Send-off dinner               |                  |            |
 | 5/8     | EXAMS                         |                  |            |
