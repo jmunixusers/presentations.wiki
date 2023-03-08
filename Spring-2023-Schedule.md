@@ -9,7 +9,7 @@
 | 2/15    | LaTeX (Dues due)              | Lam              | 11         |
 | 2/22    | Arduino                       | Dean & Ripley    | 10         |
 | 3/1     | Containers & web              | Ben & Ray        | 12         |
-| 3/8     | Containers & web              | Ben & Ray        |            |
+| 3/8     | Containers & web              | Ben & Ray        | 11         |
 | 3/15    | SPRING BREAK                  |                  |            |
 | 3/22    | Lightning Talks (Elections?)  |                  |            |
 | 3/29    | Distros?                      |                  |            |
