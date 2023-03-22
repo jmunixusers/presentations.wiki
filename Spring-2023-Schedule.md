@@ -11,7 +11,7 @@
 | 3/1     | Containers & web              | Ben & Ray        | 12         |
 | 3/8     | Containers & web              | Ben & Ray        | 11         |
 | 3/15    | SPRING BREAK                  |                  |            |
-| 3/22    | Lightning Talks (Elections?)  |                  |            |
+| 3/22    | Lightning Talks (Elections?)  |                  | 15         |
 | 3/29    | Distros?                      |                  |            |
 | 4/5     |                               |                  |            |
 | 4/12    | Encryption                    | Nick             |            |
