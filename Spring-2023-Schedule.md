@@ -13,7 +13,7 @@
 | 3/15    | SPRING BREAK                  |                  |            |
 | 3/22    | Lightning Talks (Elections?)  |                  | 15         |
 | 3/29    | Distros                       |                  | 12         |
-| 4/5     | Licensing                     |                  |            |
+| 4/5     | Licensing                     |                  | 11         |
 | 4/12    | Encryption                    | Nick             |            |
 | 4/19    | Networking                    | Ripley           |            |
 | 4/26    | (Lam away)                    |                  |            |
