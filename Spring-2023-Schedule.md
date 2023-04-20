@@ -16,7 +16,7 @@
 | 4/5     | Licensing                     |                  | 11         |
 | 4/12    | Encryption                    | Nick             |  8         |
 | 4/19    | Networking                    | Ripley           | 14         |
-| 4/26    | (Lam away)                    |                  |            |
+| 4/26    | Game night                    |                  |            |
 | 5/3     | Send-off dinner               |                  |            |
 | 5/8     | EXAMS                         |                  |            |
 
