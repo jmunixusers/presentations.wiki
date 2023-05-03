@@ -17,7 +17,7 @@
 | 4/12    | Encryption                    | Nick             |  8         |
 | 4/19    | Networking                    | Ripley           | 14         |
 | 4/26    | Game night                    |                  | 11         |
-| 5/3     | Send-off dinner               |                  |            |
+| 5/3     | Send-off dinner               |                  | 12         |
 | 5/8     | EXAMS                         |                  |            |
 
 ## TBD
