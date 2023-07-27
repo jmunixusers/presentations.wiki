@@ -3,7 +3,7 @@
 | Date    | Event                         | Presenter   | Attendance |
 |---------|-------------------------------|-------------|------------|
 | 8/23    | Classes start                 |             |            |
-| 8/??    | Student Org Night             |             |            |
+| 8/25    | Student Org Night - AUBC      |             |            |
 | 8/30    |                               |             |            |
 | 9/6     |                               |             |            |
 | 9/13    |                               |             |            |
