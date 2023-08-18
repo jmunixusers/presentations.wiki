@@ -20,3 +20,8 @@
 | 11/29   |                               |             |            |
 | 12/6    |                               |             |            |
 | 12/13   | Finals                        |             |            |
+
+## Ideas
+
+- Jonathan - game modding
+- Jackson - VR internship
