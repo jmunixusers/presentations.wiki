@@ -25,3 +25,5 @@
 
 - Jonathan - game modding
 - Jackson - VR internship
+- Ray - Docker/K8s/CI - maybe two weeks
+- Liam - AWS
