@@ -4,7 +4,7 @@
 |---------|-------------------------------|-------------|------------|
 | 8/23    | Classes start                 |             |            |
 | 8/25    | Student Org Night - AUBC      |             |            |
-| 8/30    | Dinner                        |             |            |
+| 8/30    | Dinner                        |             | 9          |
 | 9/6     | VS Code                       | Lam         |            |
 | 9/13    | Vim                           | Emil        |            |
 | 9/20    | Git 101                       | Ripley      |            |
