@@ -6,7 +6,7 @@
 | 8/25    | Student Org Night - AUBC      |             |            |
 | 8/30    | Dinner                        |             | 9          |
 | 9/6     | VS Code                       | Lam         | 21         |
-| 9/13    | Vim                           | Ripley      |            |
+| 9/13    | Vim                           | Ripley      | 15         |
 | 9/20    | Git 101                       | Ripley      |            |
 | 9/27    | Debugging                     | Lam         |            |
 | 10/4    | Internship panel              |             |            |
