@@ -9,7 +9,7 @@
 | 9/13    | Vim                           | Ripley      | 15         |
 | 9/20    | Git 101                       | Ripley      | 12         |
 | 9/27    | Debugging                     | Lam         |            |
-| 10/4    | Internship panel              |             |            |
+| 10/4    | Home Assistant                | Ricardo     |            |
 | 10/11   | Game night                    |             |            |
 | 10/18   | Fall Break                    |             |            |
 | 10/25   |                               |             |            |
