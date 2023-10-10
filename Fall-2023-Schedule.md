@@ -12,7 +12,7 @@
 | 10/4    | Home Assistant                | Ricardo     | 16         |
 | 10/11   | Game night                    |             |            |
 | 10/18   | Fall Break                    |             |            |
-| 10/25   |                               |             |            |
+| 10/25   | VR dev                        | Jackson     |            |
 | 11/1    |                               |             |            |
 | 11/8    |                               |             |            |
 | 11/15   |                               |             |            |
@@ -24,6 +24,5 @@
 ## Ideas
 
 - Jonathan - game modding
-- Jackson - VR internship
 - Ray - Docker/K8s/CI - maybe two weeks
 - Liam - AWS
