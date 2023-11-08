@@ -14,7 +14,7 @@
 | 10/18   | Fall Break                    |             |            |
 | 10/25   | VR dev                        | Jackson     |  9         |
 | 11/1    | Game Modding                  | Jonathan    |  9         |
-| 11/8    | Docker / k8s I                | Ray         |            |
+| 11/8    | Docker / k8s I                | Ray         |  7         |
 | 11/15   | Docker / k8s II               | Ray         |            |
 | 11/22   | Thanksgiving                  |             |            |
 | 11/29   | Lightning talks               |             |            |
@@ -23,5 +23,4 @@
 
 ## Ideas
 
-- Ray - Docker/K8s/CI - maybe two weeks
 - Liam - AWS
