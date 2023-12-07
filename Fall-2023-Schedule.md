@@ -18,7 +18,7 @@
 | 11/15   | Kubernetes                    | Ray         |  9         |
 | 11/22   | Thanksgiving                  |             |            |
 | 11/29   | Lightning talks               |             | 10         |
-| 12/6    | Dinner                        |             |            |
+| 12/6    | Dinner                        |             |  7         |
 | 12/13   | Finals                        |             |            |
 
 ## Ideas
