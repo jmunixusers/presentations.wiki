@@ -2,7 +2,7 @@
 
 | Date    | Event                         | Presenter        | Attendance |
 |---------|-------------------------------|------------------|------------|
-| 1/24    | Welcome back dinner           |                  |            |
+| 1/24    | Welcome back dinner           |                  | 10         |
 | 1/31    | Welcome/Linux/Distros/CLI     | Ripley           |            |
 | 2/7     | Bash scripting                | Emil/Ray         |            |
 | 2/14    | Python backend                | Ray/Ben          |            |
