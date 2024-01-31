@@ -18,3 +18,9 @@
 | 4/24    |                               |                  |            |
 | 5/1     | Send-off dinner               |                  |            |
 | 5/8     | EXAMS                         |                  |            |
+
+## Ideas
+- Home server - Proxmox/Docker/Portainer/Casa
+- Editors - vim/emacs face off
+- Rust operating systems
+- LaTeX
