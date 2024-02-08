@@ -4,7 +4,7 @@
 |---------|-------------------------------|------------------|------------|
 | 1/24    | Welcome back dinner           |                  | 10         |
 | 1/31    | Welcome/Linux/Distros/CLI     | Ripley           |  9         |
-| 2/7     | Bash scripting                | Lam / Brent      | 10         |
+| 2/7     | Bash scripting                | Lam / Brent      | 11         |
 | 2/14    | Python backend                | Ray/Ben          |            |
 | 2/21    | JS frontend                   | Ben/Ray          |            |
 | 2/28    | Databases                     | Ripley           |            |
