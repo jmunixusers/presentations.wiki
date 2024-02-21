@@ -6,7 +6,7 @@
 | 1/31    | Welcome/Linux/Distros/CLI     | Ripley           |  9         |
 | 2/7     | Bash scripting                | Lam / Brent      | 11         |
 | 2/14    | Valentines break              |                  |            |
-| 2/21    | Python backend                | Ray/Ben          |            |
+| 2/21    | Python backend                | Ray/Ben          | 11         |
 | 2/28    | JS frontend                   | Ben/Ray          |            |
 | 3/6     | Databases                     | Ripley           |            |
 | 3/13    | SPRING BREAK                  |                  |            |
