@@ -8,7 +8,7 @@
 | 2/14    | Valentines break              |                  |            |
 | 2/21    | Python backend                | Ray/Ben          | 12         |
 | 2/28    | JS frontend                   | Ben/Ray          | 10         |
-| 3/6     | Game night                    |                  |            |
+| 3/6     | Game night                    | Costco           | 11         |
 | 3/13    | SPRING BREAK                  |                  |            |
 | 3/20    | Databases                     | Ripley           |            |
 | 3/27    |                               |                  |            |
