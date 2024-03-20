@@ -10,7 +10,7 @@
 | 2/28    | JS frontend                   | Ben/Ray          | 10         |
 | 3/6     | Game night                    | Costco           | 11         |
 | 3/13    | SPRING BREAK                  |                  |            |
-| 3/20    | Databases                     | Ripley           |            |
+| 3/20    | Databases                     | Ripley           | 16         |
 | 3/27    | Plex                          | Jackson          |            |
 | 4/3     | (No Ray)                      |                  |            |
 | 4/10    |                               |                  |            |
