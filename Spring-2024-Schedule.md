@@ -12,7 +12,7 @@
 | 3/13    | SPRING BREAK                  |                  |            |
 | 3/20    | Databases                     | Ripley           | 16         |
 | 3/27    | Plex                          | Jackson          | 12         |
-| 4/3     | regex (No Ray)                | Connor           |            |
+| 4/3     | regex (No Ray)                | Connor           | 11         |
 | 4/10    |                               |                  |            |
 | 4/17    |                               |                  |            |
 | 4/24    |                               |                  |            |
