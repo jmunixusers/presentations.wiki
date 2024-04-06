@@ -14,7 +14,7 @@
 | 3/27    | Plex                          | Jackson          | 12         |
 | 4/3     | regex (No Ray)                | Connor           | 11         |
 | 4/10    | Intel PIN                     | Lam              |            |
-| 4/17    |                               |                  |            |
+| 4/17    | groff / tmux                  |                  |            |
 | 4/24    | Lightning talks               |                  |            |
 | 5/1     | Send-off dinner               |                  |            |
 | 5/8     | EXAMS                         |                  |            |
