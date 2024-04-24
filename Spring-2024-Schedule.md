@@ -15,7 +15,7 @@
 | 4/3     | regex (No Ray)                | Connor           | 11         |
 | 4/10    | Intel PIN                     | Lam              |  9         |
 | 4/17    | groff / tmux                  | Mitch / John     |  8         |
-| 4/24    | Lightning talks               |                  |            |
+| 4/24    | Lightning talks               |                  | 14         |
 | 5/1     | Send-off dinner               |                  |            |
 | 5/8     | EXAMS                         |                  |            |
 
