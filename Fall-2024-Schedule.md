@@ -22,3 +22,5 @@
 | 12/11   | Finals                        |             |            |
 
 ## Ideas
+- Bash as a real programming language [Notes](https://gist.github.com/dan4thewin/a7c4f072ed09953b3f9b9c2a5d241bd0)
+- Mesh VPN (Tailscale with friends)
