@@ -5,14 +5,16 @@
 | 8/21    | Classes start                 |             |            |
 | 8/23    | Student Org Night             |             |            |
 | 8/28    | Dinner                        |             |            |
-| 9/4     |                               |             |            |
-| 9/11    |                               |             |            |
-| 9/18    |                               |             |            |
-| 9/25    |                               |             |            |
+| 9/4     | VS Code                       | Lam         |            |
+| 9/5     | CS/IT Club Night              |             |            |
+| 9/11    | Distros                       |             |            |
+| 9/18    | CLI                           |             |            |
+| 9/25    | Debugging (No Ray)            | Lam         |            |
 | 10/2    |                               |             |            |
 | 10/9    |                               |             |            |
 | 10/16   | Fall Break                    |             |            |
 | 10/23   |                               |             |            |
+| 10/27-29| ATO                           |             |            |
 | 10/30   |                               |             |            |
 | 11/6    |                               |             |            |
 | 11/13   |                               |             |            |
