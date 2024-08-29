@@ -4,7 +4,7 @@
 |---------|-------------------------------|-------------|------------|
 | 8/21    | Classes start                 |             |            |
 | 8/23    | Student Org Night             |             |            |
-| 8/28    | Dinner                        |             |            |
+| 8/28    | Dinner                        |             | 11         |
 | 9/4     | VS Code                       | Lam         |            |
 | 9/5     | CS/IT Club Night              |             |            |
 | 9/11    | Distros                       |             |            |
