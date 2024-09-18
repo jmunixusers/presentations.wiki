@@ -8,7 +8,7 @@
 | 9/4     | VS Code                       | Lam         | 28         |
 | 9/5     | CS/IT Club Night              |             |            |
 | 9/11    | Distros                       |             | 14         |
-| 9/18    | CLI                           |             |            |
+| 9/18    | CLI                           |             |  7         |
 | 9/25    | Debugging (No Ray)            | Lam         |            |
 | 10/2    |                               |             |            |
 | 10/9    |                               |             |            |
