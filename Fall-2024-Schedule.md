@@ -9,7 +9,7 @@
 | 9/5     | CS/IT Club Night              |             |            |
 | 9/11    | Distros                       |             | 14         |
 | 9/18    | CLI                           |             |  7         |
-| 9/25    | Debugging (No Ray)            | Lam         |            |
+| 9/25    | Debugging (No Ray)            | Lam         | 11         |
 | 10/2    | OSS Alternatives              | Connor      |            |
 | 10/9    |                               |             |            |
 | 10/16   | Fall Break                    |             |            |
