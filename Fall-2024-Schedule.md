@@ -10,7 +10,7 @@
 | 9/11    | Distros                       |             | 14         |
 | 9/18    | CLI                           |             |  7         |
 | 9/25    | Debugging (No Ray)            | Lam         | 11         |
-| 10/2    | OSS Alternatives              | Connor      |            |
+| 10/2    | OSS Alternatives              | Connor      |  7         |
 | 10/9    | Homelab/De-google             | Jackson     |            |
 | 10/16   | Fall Break                    |             |            |
 | 10/23   |                               |             |            |
