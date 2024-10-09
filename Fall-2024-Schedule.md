@@ -11,7 +11,7 @@
 | 9/18    | CLI                           |             |  7         |
 | 9/25    | Debugging (No Ray)            | Lam         | 11         |
 | 10/2    | OSS Alternatives              | Connor      |  7         |
-| 10/9    | Homelab/De-google             | Jackson     |  8         |
+| 10/9    | Homelab/De-google             | Jackson     |  9         |
 | 10/16   | Fall Break                    |             |            |
 | 10/23   |                               |             |            |
 | 10/27-29| ATO                           |             |            |
