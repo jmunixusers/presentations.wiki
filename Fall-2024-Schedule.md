@@ -13,7 +13,7 @@
 | 10/2    | OSS Alternatives              | Connor      |  7         |
 | 10/9    | Homelab/De-google             | Jackson     |  9         |
 | 10/16   | Fall Break                    |             |            |
-| 10/23   | Docker vs sysadmins           | Ray         |            |
+| 10/23   | Docker vs sysadmins           | Ray         |  6         |
 | 10/30   | ATO Recap                     |             |            |
 | 11/6    |                               |             |            |
 | 11/13   |                               |             |            |
