@@ -15,7 +15,7 @@
 | 10/16   | Fall Break                    |             |            |
 | 10/23   | Docker vs sysadmins           | Ray         |  6         |
 | 10/30   | ATO Recap                     |             | 11         |
-| 11/6    | Kubernetes                    | Ray         |            |
+| 11/6    | Kubernetes                    | Ray         |  5         |
 | 11/13   |                               |             |            |
 | 11/20   |                               |             |            |
 | 11/27   | Thanksgiving                  |             |            |
