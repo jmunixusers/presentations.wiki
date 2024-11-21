@@ -17,7 +17,7 @@
 | 10/30   | ATO Recap                     |             | 11         |
 | 11/6    | Kubernetes                    | Ray         |  5         |
 | 11/13   | Lightning talks               |             |  8         |
-| 11/20   | Game night                    |             |            |
+| 11/20   | Game night                    |             | 10         |
 | 11/27   | Thanksgiving                  |             |            |
 | 12/4    | Dinner                        |             |            |
 | 12/11   | Finals                        |             |            |
