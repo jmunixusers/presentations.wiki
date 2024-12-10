@@ -19,7 +19,7 @@
 | 11/13   | Lightning talks               |             |  8         |
 | 11/20   | Game night                    |             | 10         |
 | 11/27   | Thanksgiving                  |             |            |
-| 12/4    | Dinner                        |             |            |
+| 12/4    | Dinner                        |             | 10         |
 | 12/11   | Finals                        |             |            |
 
 ## Ideas
