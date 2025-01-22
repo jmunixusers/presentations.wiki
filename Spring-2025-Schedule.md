@@ -3,7 +3,7 @@
 | Date    | Event                         | Presenter        | Attendance |
 |---------|-------------------------------|------------------|------------|
 | 1/29    | Welcome back dinner           |                  |            |
-| 2/5     | Welcome to UUG                |                  |            |
+| 2/5     | Welcome to UUG                | Ripley           |            |
 | 2/12    | Homelab pt1                   |                  |            |
 | 2/19    |                               |                  |            |
 | 2/26    |                               |                  |            |
