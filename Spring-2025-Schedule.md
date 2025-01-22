@@ -3,8 +3,8 @@
 | Date    | Event                         | Presenter        | Attendance |
 |---------|-------------------------------|------------------|------------|
 | 1/29    | Welcome back dinner           |                  |            |
-| 2/5     |                               |                  |            |
-| 2/12    |                               |                  |            |
+| 2/5     | Welcome to UUG                |                  |            |
+| 2/12    | Homelab pt1                   |                  |            |
 | 2/19    |                               |                  |            |
 | 2/26    |                               |                  |            |
 | 3/5     |                               |                  |            |
@@ -18,3 +18,11 @@
 | 4/30    |                               |                  |            |
 | 5/7     | Send-off dinner               |                  |            |
 | 5/14    | EXAMS                         |                  |            |
+
+## Ideas
+- Code scanning / app security
+- Backups, data redundancy
+- Self-hosting workshop
+- Lightning talks
+- CI/DevOps
+- systemd
