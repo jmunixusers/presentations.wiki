@@ -26,3 +26,4 @@
 - Lightning talks
 - CI/DevOps
 - systemd
+- Syncthing
