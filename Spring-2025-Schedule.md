@@ -2,9 +2,9 @@
 
 | Date    | Event                         | Presenter        | Attendance |
 |---------|-------------------------------|------------------|------------|
-| 1/29    | Welcome back dinner           |                  |            |
-| 2/5     | Welcome to UUG                | Ripley           |            |
-| 2/12    | Homelab pt1                   |                  |            |
+| 1/29    | Welcome back dinner           |                  | 11         |
+| 2/5     | Welcome to UUG                | Ripley           |  9         |
+| 2/12    | Homelab pt1                   | Ray & Connor     |            |
 | 2/19    |                               |                  |            |
 | 2/26    |                               |                  |            |
 | 3/5     |                               |                  |            |
