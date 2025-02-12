@@ -4,9 +4,9 @@
 |---------|-------------------------------|------------------|------------|
 | 1/29    | Welcome back dinner           |                  | 11         |
 | 2/5     | Welcome to UUG                | Ripley           |  9         |
-| 2/12    | Homelab pt1                   | Ray & Connor     |            |
-| 2/19    |                               |                  |            |
-| 2/26    |                               |                  |            |
+| 2/12    | Snow day                      |                  |            |
+| 2/19    | Home lab theory               | Ray & Connor     |            |
+| 2/26    | Home lab practice             | Ray & Connor     |            |
 | 3/5     |                               |                  |            |
 | 3/12    |                               |                  |            |
 | 3/19    | SPRING BREAK                  |                  |            |
