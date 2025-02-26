@@ -6,7 +6,7 @@
 | 2/5     | Welcome to UUG                | Ripley           |  9         |
 | 2/12    | Snow day                      |                  |            |
 | 2/19    | Snow day                      |                  |            |
-| 2/26    | Home lab theory               | Ray & Connor     | 13         |
+| 2/26    | Home lab theory               | Ray & Connor     | 14         |
 | 3/5     | Home lab practice             | Ray & Connor     |            |
 | 3/12    |                               |                  |            |
 | 3/19    | SPRING BREAK                  |                  |            |
