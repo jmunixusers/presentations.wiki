@@ -8,10 +8,10 @@
 | 2/19    | Snow day                      |                  |            |
 | 2/26    | Home lab theory               | Ray & Connor     | 14         |
 | 3/5     | Home lab practice             | Ray & Connor     | 12         |
-| 3/12    |                               |                  |            |
+| 3/12    | systemd                       | Ripley           |            |
 | 3/19    | SPRING BREAK                  |                  |            |
-| 3/26    |                               |                  |            |
-| 4/2     |                               |                  |            |
+| 3/26    | Lightning talks               |                  |            |
+| 4/2     | DevOps                        | Connor & Jackson |            |
 | 4/9     |                               |                  |            |
 | 4/16    |                               |                  |            |
 | 4/23    |                               |                  |            |
@@ -22,8 +22,6 @@
 ## Ideas
 - Code scanning / app security
 - Backups, data redundancy
-- Self-hosting workshop
 - Lightning talks
 - CI/DevOps
-- systemd
 - Syncthing
