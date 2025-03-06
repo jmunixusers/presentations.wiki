@@ -21,7 +21,7 @@
 
 ## Ideas
 - Code scanning / app security
-- Backups, data redundancy
+- Backups, data redundancy +1
 - Lightning talks
 - CI/DevOps
 - Syncthing
