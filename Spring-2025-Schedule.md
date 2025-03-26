@@ -10,7 +10,7 @@
 | 3/5     | Home lab practice             | Ray & Connor     | 12         |
 | 3/12    | systemd                       | Ripley           | 10         |
 | 3/19    | SPRING BREAK                  |                  |            |
-| 3/26    | Lightning talks               |                  |            |
+| 3/26    | Lightning talks               |                  | 14         |
 | 3/27    | CS/IT Club Mixer              |                  |            |
 | 4/2     | DevOps                        | Connor & Jackson |            |
 | 4/9     |                               |                  |            |
