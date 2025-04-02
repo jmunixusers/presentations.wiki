@@ -24,3 +24,6 @@
 - Code scanning / app security
 - Backups, data redundancy +1
 - Syncthing
+- Kubernetes
+- Networking
+- CPOSC in review
