@@ -13,10 +13,10 @@
 | 3/26    | Lightning talks               |                  | 14         |
 | 3/27    | CS/IT Club Mixer              |                  |            |
 | 4/2     | DevOps                        | Connor & Jackson | 13         |
-| 4/9     |                               |                  |            |
+| 4/9     | Trusting trust                | Lam              |            |
 | 4/16    |                               |                  |            |
 | 4/23    |                               |                  |            |
-| 4/30    |                               |                  |            |
+| 4/30    | CPOSC Review                  | Officers         |            |
 | 5/7     | Send-off dinner               |                  |            |
 | 5/14    | EXAMS                         |                  |            |
 
