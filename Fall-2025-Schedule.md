@@ -19,6 +19,7 @@
 | 11/19   |                               |                  |            |
 | 11/26   | Thanksgiving Break            |                  |            |
 | 12/3    |                               |                  |            |
+| 12/10   | Finals                        |                  |            |
 
 ## Ideas
 - Backups, data redundancy +1
