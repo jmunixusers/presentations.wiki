@@ -15,7 +15,7 @@
 | 4/2     | DevOps                        | Connor & Jackson | 13         |
 | 4/9     | Trusting trust                | Lam              | 15         |
 | 4/16    | Kubernetes                    | Ripley           |            |
-| 4/23    |                               |                  |            |
+| 4/23    | Game night                    |                  |            |
 | 4/30    | CPOSC Review                  | Officers         |            |
 | 5/7     | Send-off dinner               |                  |            |
 | 5/14    | EXAMS                         |                  |            |
@@ -26,4 +26,3 @@
 - Syncthing
 - Kubernetes
 - Networking
-- CPOSC in review
