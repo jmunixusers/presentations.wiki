@@ -24,6 +24,7 @@
 ## Ideas
 - Backups, data redundancy +1
 - Syncthing
+- Meshtastic
 - Networking/routing
 - Quantum
 - awk scripting
