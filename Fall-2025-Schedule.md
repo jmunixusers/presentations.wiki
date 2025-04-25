@@ -28,3 +28,4 @@
 - Networking/routing
 - Quantum
 - awk scripting
+- Debugging Linux
