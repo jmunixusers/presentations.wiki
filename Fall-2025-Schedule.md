@@ -29,3 +29,4 @@
 - Quantum
 - awk scripting
 - Debugging Linux
+- Good/advanced git - add patch, rebase, commit amend, worktrees, gitattributes
