@@ -28,7 +28,8 @@
 - Networking/routing
 - Quantum
 - awk scripting
-- Debugging Linux
+- Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
 - Software defined radio
 - Prog lang potpourri 
 - Good/advanced git - add patch, rebase, commit amend, worktrees, gitattributes
+- Neovim/editors
