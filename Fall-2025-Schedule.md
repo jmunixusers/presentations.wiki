@@ -33,3 +33,4 @@
 - Prog lang potpourri 
 - Good/advanced git - add patch, rebase, commit amend, worktrees, gitattributes
 - Neovim/editors
+- Ansible
