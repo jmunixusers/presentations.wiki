@@ -26,3 +26,4 @@
 - Syncthing
 - Kubernetes
 - Networking
+- Neovim/editors
