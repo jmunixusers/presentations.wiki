@@ -22,15 +22,16 @@
 | 12/10   | Finals                        |                  |            |
 
 ## Ideas
-- Backups, data redundancy +1
-- Syncthing
-- Meshtastic
-- Networking/routing
-- Quantum
-- awk scripting
-- Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
-- Software defined radio
-- Prog lang potpourri 
-- Good/advanced git - add patch, rebase, commit amend, worktrees, gitattributes
-- Neovim/editors
 - Ansible
+- awk scripting
+- Backups, data redundancy +1
+- Danger distros - Arch, NixOS, Silverblue
+- Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
+- Good/advanced git - add patch, rebase, commit amend, worktrees, gitattributes
+- Meshtastic
+- Neovim/editors
+- Networking/routing
+- Prog lang potpourri 
+- Quantum
+- Software defined radio
+- Syncthing
