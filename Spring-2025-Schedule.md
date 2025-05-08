@@ -17,7 +17,7 @@
 | 4/16    | Kubernetes                    | Ripley           | 13         |
 | 4/23    | Game night                    |                  | 13         |
 | 4/30    | CPOSC Review                  | Officers         | 11         |
-| 5/7     | Send-off dinner               |                  |            |
+| 5/7     | Send-off dinner               |                  | 12         |
 | 5/14    | EXAMS                         |                  |            |
 
 ## Ideas
