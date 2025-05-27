@@ -25,6 +25,7 @@
 - Ansible
 - awk scripting
 - Backups, data redundancy +1
+- BASH/Shell scripting
 - Copyright/licensing
 - Danger distros - Arch, NixOS, Silverblue
 - Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
@@ -38,3 +39,4 @@
 - Software defined radio
 - Stratoshark
 - Syncthing
+- TMUX
