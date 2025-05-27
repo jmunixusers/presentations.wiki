@@ -34,6 +34,7 @@
 - Networking/routing
 - Prog lang potpourri 
 - Quantum
+- RSS/Newsboat
 - Software defined radio
 - Stratoshark
 - Syncthing
