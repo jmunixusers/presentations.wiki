@@ -39,4 +39,4 @@
 - Software defined radio
 - Stratoshark
 - Syncthing
-- TMUX
+- Tmux
