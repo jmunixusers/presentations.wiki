@@ -29,6 +29,7 @@
 - Copyright/licensing
 - Danger distros - Arch, NixOS, Silverblue
 - Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
+- ecc
 - Good/advanced git - add patch, rebase, commit amend, worktrees, gitattributes
 - Meshtastic
 - Neovim/editors
