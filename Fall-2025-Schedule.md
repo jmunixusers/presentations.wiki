@@ -5,10 +5,10 @@
 | 8/20    | Classes start                 |                  |            |
 | 8/22    | Student Org Night             |                  |            |
 | 8/27    | Jalisco                       |                  |            |
-| 9/3     |                               |                  |            |
-| 9/4     | CS Org Night                  |                  |            |
-| 9/10    |                               |                  |            |
-| 9/17    |                               |                  |            |
+| 9/3     | Why the Linux?                | Lam              |            |
+| 9/4     | CS/IT Org Night               |                  |            |
+| 9/10    | Lightning / UUG 101           | Connor           |            |
+| 9/17    | VS Code                       |                  |            |
 | 9/24    |                               |                  |            |
 | 10/1    |                               |                  |            |
 | 10/8    |                               |                  |            |
