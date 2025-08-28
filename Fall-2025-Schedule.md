@@ -27,6 +27,7 @@
 - awk scripting
 - Backups, data redundancy +1
 - BASH/Shell scripting
+- Blazor
 - Copyright/licensing
 - Danger distros - Arch, NixOS, Silverblue
 - Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
