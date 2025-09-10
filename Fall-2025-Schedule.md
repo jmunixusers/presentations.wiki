@@ -6,7 +6,7 @@
 | 8/22    | Student Org Night             |                  |            |
 | 8/27    | Jalisco                       |                  | 19         |
 | 9/3     | Why the Linux?                | Lam              | 24         |
-| 9/4     | CS/IT Org Night               |                  |            |
+| 9/4     | CS/IT Org Night               |                  | 19         |
 | 9/10    | Lightning / UUG 101           | Connor           |            |
 | 9/17    | VS Code                       | Lam              |            |
 | 9/24    |                               |                  |            |
