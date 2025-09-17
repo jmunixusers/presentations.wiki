@@ -8,7 +8,7 @@
 | 9/3     | Why the Linux?                | Lam              | 24         |
 | 9/4     | CS/IT Org Night               |                  |            |
 | 9/10    | Lightning / UUG 101           | Connor           | 19         |
-| 9/17    | VS Code                       | Lam              |            |
+| 9/17    | VS Code                       | Lam              | 17         |
 | 9/24    | Git 101                       | Ripley           |            |
 | 10/1    |                               |                  |            |
 | 10/8    |                               |                  |            |
