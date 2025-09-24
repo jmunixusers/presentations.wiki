@@ -9,7 +9,7 @@
 | 9/4     | CS/IT Org Night               |                  |            |
 | 9/10    | Lightning / UUG 101           | Connor           | 19         |
 | 9/17    | VS Code                       | Lam              | 21         |
-| 9/24    | Git 101 / 201                 | Ripley           |            |
+| 9/24    | Git 101 / 201                 | Ripley           | 12         |
 | 10/1    | Git 301 / 401                 | Ripley           |            |
 | 10/8    | ecc                           | Ajax             |            |
 | 10/15   | NixOS                         | Nicholas/Brennan |            |
