@@ -12,12 +12,12 @@
 | 9/24    | Git 101 / 201                 | Ripley           | 12         |
 | 10/1    | Git 301 / 401                 | Ripley           | 13         |
 | 10/8    | ecc                           | Ajax             | 15         |
-| 10/15   | NixOS                         | Nicholas/Brennan | 18         |
+| 10/15   | NixOS                         | Nicholas         | 18         |
 | 10/22   | Fall Break                    |                  |            |
-| 10/29   |                               |                  |            |
+| 10/29   | Binary instrumentation        | Lam              |            |
 | 11/5    |                               |                  |            |
 | 11/12   |                               |                  |            |
-| 11/19   |                               |                  |            |
+| 11/19   | Lightning talks               |                  |            |
 | 11/26   | Thanksgiving Break            |                  |            |
 | 12/3    | Jalisco                       |                  |            |
 | 12/10   | Finals                        |                  |            |
