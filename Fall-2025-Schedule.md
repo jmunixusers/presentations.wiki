@@ -12,7 +12,7 @@
 | 9/24    | Git 101 / 201                 | Ripley           | 12         |
 | 10/1    | Git 301 / 401                 | Ripley           | 13         |
 | 10/8    | ecc                           | Ajax             | 15         |
-| 10/15   | NixOS                         | Nicholas/Brennan |            |
+| 10/15   | NixOS                         | Nicholas/Brennan | 15         |
 | 10/22   | Fall Break                    |                  |            |
 | 10/29   |                               |                  |            |
 | 11/5    |                               |                  |            |
