@@ -16,8 +16,8 @@
 | 10/22   | Fall Break                    |                  |            |
 | 10/29   | Binary instrumentation        | Lam              |            |
 | 11/5    |                               |                  |            |
-| 11/12   |                               |                  |            |
-| 11/19   | Lightning talks               |                  |            |
+| 11/12   | Lightning talks               |                  |            |
+| 11/19   | Game night                    |                  |            |
 | 11/26   | Thanksgiving Break            |                  |            |
 | 12/3    | Jalisco                       |                  |            |
 | 12/10   | Finals                        |                  |            |
