@@ -14,7 +14,7 @@
 | 10/8    | ecc                           | Ajax             | 15         |
 | 10/15   | NixOS                         | Nicholas         | 18         |
 | 10/22   | Fall Break                    |                  |            |
-| 10/29   | Binary instrumentation        | Lam              | 16         |
+| 10/29   | Binary instrumentation        | Lam              | 17         |
 | 11/5    | Languages                     | Connor           |            |
 | 11/12   | Lightning talks               |                  |            |
 | 11/19   | Game night                    |                  |            |
