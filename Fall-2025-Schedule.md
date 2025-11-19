@@ -17,7 +17,7 @@
 | 10/29   | Binary instrumentation        | Lam              | 17         |
 | 11/5    | Languages                     | Connor           | 16         |
 | 11/12   | Lightning talks               |                  | 14         |
-| 11/19   | Game night                    |                  |            |
+| 11/19   | Game night                    |                  |  9         |
 | 11/26   | Thanksgiving Break            |                  |            |
 | 12/3    | Jalisco                       |                  |            |
 | 12/10   | Finals                        |                  |            |
