@@ -1,0 +1,38 @@
+## Semester Calendar
+
+| Date    | Event                         | Presenter        | Attendance |
+|---------|-------------------------------|------------------|------------|
+| 1/28    | Welcome back dinner           |                  |            |
+| 2/4     |                               |                  |            |
+| 2/11    |                               |                  |            |
+| 2/18    |                               |                  |            |
+| 2/25    |                               |                  |            |
+| 3/4     |                               |                  |            |
+| 3/11    |                               |                  |            |
+| 3/18    | Spring break                  |                  |            |
+| 3/25    |                               |                  |            |
+| 3/28    | CPOSC                         |                  |            |
+| 4/1     |                               |                  |            |
+| 4/8     |                               |                  |            |
+| 4/15    |                               |                  |            |
+| 4/22    |                               |                  |            |
+| 5/6     | Send-off dinner               |                  |            |
+| 5/17    | EXAMS                         |                  |            |
+
+## Ideas
+- Ansible
+- awk scripting
+- Backups, data redundancy +1
+- BASH/Shell scripting
+- Blazor (all of .net)
+- Copyright/licensing
+- Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
+- Meshtastic
+- Neovim/editors
+- Networking/routing
+- Quantum
+- RSS/Newsboat
+- Software defined radio
+- Stratoshark
+- Syncthing
+- Tmux
