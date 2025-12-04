@@ -19,7 +19,7 @@
 | 11/12   | Lightning talks               |                  | 14         |
 | 11/19   | Game night                    |                  |  9         |
 | 11/26   | Thanksgiving Break            |                  |            |
-| 12/3    | Jalisco                       |                  |            |
+| 12/3    | Jalisco                       |                  | 18         |
 | 12/10   | Finals                        |                  |            |
 
 ## Ideas
