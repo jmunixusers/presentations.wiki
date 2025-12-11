@@ -20,7 +20,7 @@
 | 11/19   | Game night                    |                  |  9         |
 | 11/26   | Thanksgiving Break            |                  |            |
 | 12/3    | Jalisco                       |                  | 18         |
-| 12/10   | Finals                        |                  |            |
+| 12/10   | Finals dinner                 |                  | 10         |
 
 ## Ideas
 - Ansible
