@@ -25,8 +25,10 @@
 - Backups, data redundancy +1
 - BASH/Shell scripting
 - Blazor (all of .net)
+- Compilers 2
 - Copyright/licensing
 - Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
+- Dual booting
 - Meshtastic
 - Neovim/editors
 - Networking/routing
