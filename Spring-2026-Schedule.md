@@ -29,9 +29,11 @@
 - Copyright/licensing
 - Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
 - Dual booting
+- GitHub pages
 - Meshtastic
 - Neovim/editors
 - Networking/routing
+- Open source project management
 - Quantum
 - RSS/Newsboat
 - Software defined radio
