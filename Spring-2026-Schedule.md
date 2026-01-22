@@ -2,7 +2,7 @@
 
 | Date    | Event                         | Presenter        | Attendance |
 |---------|-------------------------------|------------------|------------|
-| 1/21    | Welcome back dinner           |                  |            |
+| 1/21    | Welcome back dinner           |                  | 15         |
 | 1/28    |                               |                  |            |
 | 2/4     |                               |                  |            |
 | 2/11    |                               |                  |            |
