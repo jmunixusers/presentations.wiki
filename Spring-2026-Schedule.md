@@ -3,7 +3,7 @@
 | Date    | Event                         | Presenter        | Attendance |
 |---------|-------------------------------|------------------|------------|
 | 1/21    | Welcome back dinner           |                  | 15         |
-| 1/28    | Lightning talks               |                  | 11         |
+| 1/28    | Lightning talks               |                  | 12         |
 | 2/4     |                               |                  |            |
 | 2/11    |                               |                  |            |
 | 2/18    |                               |                  |            |
