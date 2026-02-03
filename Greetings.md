@@ -18,7 +18,7 @@
 | Dec 1    | Hello UUG,                              | Good afternoon friends,           | Namaste,                  |
 | Jan 3    |                                         |                                   | Buongiorno,               |
 | Jan 4    |                                         | Welcome back Unix Users,          | Witam,                    |
-| Feb 1    | Howdy folks,                            | Good evening lads and lasses,     |                           |
+| Feb 1    | Howdy folks,                            | Good evening lads and lasses,     | Wah Gwaan,                |
 | Feb 2    |                                         | Hey there users of Unix,          |                           |
 | Feb 3    | Good evening on this fine Monday night, | Ladies and gentlemen,             |                           |
 | Feb 4    |                                         | Namaste UUG,                      |                           |
