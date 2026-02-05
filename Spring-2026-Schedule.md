@@ -5,7 +5,7 @@
 | 1/21    | Welcome back dinner           |                  | 15         |
 | 1/28    | Lightning talks               |                  | 12         |
 | 2/4     | VS Code                       | Lam              | 21         |
-| 2/11    |                               |                  |            |
+| 2/11    | Storage/ZFS                   | Connor           |            |
 | 2/18    |                               |                  |            |
 | 2/25    |                               |                  |            |
 | 3/4     |                               |                  |            |
