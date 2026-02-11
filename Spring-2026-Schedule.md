@@ -5,10 +5,10 @@
 | 1/21    | Welcome back dinner           |                  | 15         |
 | 1/28    | Lightning talks               |                  | 12         |
 | 2/4     | VS Code                       | Lam              | 21         |
-| 2/11    | Storage/ZFS                   | Connor           |            |
-| 2/18    | Hacking                       | John             |            |
-| 2/25    | Manufacturing                 | Ben              |            |
-| 3/4     |                               |                  |            |
+| 2/11    | Storage/ZFS                   | Connor           | 17         |
+| 2/18    | Hacking                       | John R           |            |
+| 2/25    | Manufacturing                 | Ben B            |            |
+| 3/4     | Meshtastic                    | Ripley           |            |
 | 3/11    |                               |                  |            |
 | 3/18    | Spring break                  |                  |            |
 | 3/25    |                               |                  |            |
