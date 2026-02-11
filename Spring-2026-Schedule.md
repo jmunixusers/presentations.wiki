@@ -6,7 +6,7 @@
 | 1/28    | Lightning talks               |                  | 12         |
 | 2/4     | VS Code                       | Lam              | 21         |
 | 2/11    | Storage/ZFS                   | Connor           |            |
-| 2/18    |                               |                  |            |
+| 2/18    | Hacking                       | John             |            |
 | 2/25    |                               |                  |            |
 | 3/4     |                               |                  |            |
 | 3/11    |                               |                  |            |
