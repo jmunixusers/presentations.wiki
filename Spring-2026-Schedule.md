@@ -7,7 +7,7 @@
 | 2/4     | VS Code                       | Lam              | 21         |
 | 2/11    | Storage/ZFS                   | Connor           |            |
 | 2/18    | Hacking                       | John             |            |
-| 2/25    |                               |                  |            |
+| 2/25    | Manufacturing                 | Ben              |            |
 | 3/4     |                               |                  |            |
 | 3/11    |                               |                  |            |
 | 3/18    | Spring break                  |                  |            |
