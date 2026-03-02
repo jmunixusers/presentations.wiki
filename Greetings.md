@@ -19,10 +19,10 @@
 | Jan 3    |                                         |                                   | Buongiorno,               |
 | Jan 4    |                                         | Welcome back Unix Users,          | Witam,                    |
 | Feb 1    | Howdy folks,                            | Good evening lads and lasses,     | Wah Gwaan,                |
-| Feb 2    |                                         | Hey there users of Unix,          |                           |
-| Feb 3    | Good evening on this fine Monday night, | Ladies and gentlemen,             |                           |
-| Feb 4    |                                         | Namaste UUG,                      |                           |
-| Mar 1    | Hey UUG crew,                           | Cheerio UUG,                      |                           |
+| Feb 2    |                                         | Hey there users of Unix,          | Suostei,                  |
+| Feb 3    | Good evening on this fine Monday night, | Ladies and gentlemen,             | Buna ziua,                |
+| Feb 4    |                                         | Namaste UUG,                      | Salam dæ uæd,             |
+| Mar 1    | Hey UUG crew,                           | Cheerio UUG,                      | S̄wạs̄dī,                   |
 | Mar 2    | Hello friends,                          |                                   |                           |
 | Mar 3    | Hello there!                            | Oi lasses and lads,               |                           |
 | Mar 4    | Salutations Unix users,                 | Heyo good friends,                |                           |
