@@ -8,7 +8,7 @@
 | 2/11    | Storage/ZFS                   | Connor           | 21         |
 | 2/18    | Hacking                       | John R           | 20         |
 | 2/25    | Manufacturing                 | Ben B            | 17         |
-| 3/4     | Meshtastic                    | Ripley           |            |
+| 3/4     | Meshtastic                    | Ripley           | 19         |
 | 3/11    |                               |                  |            |
 | 3/18    | Spring break                  |                  |            |
 | 3/25    |                               |                  |            |
