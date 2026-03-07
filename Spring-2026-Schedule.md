@@ -9,7 +9,7 @@
 | 2/18    | Hacking                       | John R           | 20         |
 | 2/25    | Manufacturing                 | Ben B            | 17         |
 | 3/4     | Meshtastic                    | Ripley           | 19         |
-| 3/11    |                               |                  |            |
+| 3/11    | Game night                    |                  |            |
 | 3/18    | Spring break                  |                  |            |
 | 3/25    |                               |                  |            |
 | 3/28    | CPOSC                         |                  |            |
