@@ -11,21 +11,21 @@
 | 3/4     | Meshtastic                    | Ripley           | 19         |
 | 3/11    | Game night                    |                  | 13         |
 | 3/18    | Spring break                  |                  |            |
-| 3/25    |                               |                  |            |
+| 3/25    | Special Presentation          | Nicholas         |            |
 | 3/28    | CPOSC                         |                  |            |
 | 4/1     |                               |                  |            |
 | 4/4     | Klines?                       |                  |            |
-| 4/8     |                               |                  |            |
-| 4/15    |                               |                  |            |
+| 4/8     | Network Theory                | Ripley/Nic       |            |
+| 4/15    | Network Practice              | Ripley/Nic       |            |
 | 4/22    |                               |                  |            |
 | 4/25    | CS Picnic                     |                  |            |
 | 5/6     | Send-off dinner               |                  |            |
 | 5/17    | EXAMS                         |                  |            |
 
 ## Ideas
+
 - Ansible
 - awk scripting
-- Backups, data redundancy +1
 - BASH/Shell scripting
 - Blazor (all of .net)
 - Compilers 2
@@ -33,7 +33,6 @@
 - Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
 - Dual booting
 - GitHub pages
-- Meshtastic
 - Neovim/editors
 - Networking/routing
 - Open source project management
