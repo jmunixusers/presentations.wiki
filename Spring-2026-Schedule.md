@@ -11,7 +11,7 @@
 | 3/4     | Meshtastic                    | Ripley           | 19         |
 | 3/11    | Game night                    |                  | 13         |
 | 3/18    | Spring break                  |                  |            |
-| 3/25    | Special Presentation          | Nicholas         |            |
+| 3/25    | Special Presentation          | Nicholas         | 18         |
 | 3/28    | CPOSC                         |                  |            |
 | 4/1     |                               |                  |            |
 | 4/4     | Klines?                       |                  |            |
