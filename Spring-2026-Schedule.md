@@ -13,7 +13,7 @@
 | 3/18    | Spring break                  |                  |            |
 | 3/25    | Special Presentation          | Nicholas         | 18         |
 | 3/28    | CPOSC                         |                  |            |
-| 4/1     |                               |                  |            |
+| 4/1     | Haskell                       | Ajax             |            |
 | 4/4     | Klines?                       |                  |            |
 | 4/8     | Network Theory                | Ripley/Nic       |            |
 | 4/15    | Network Practice              | Ripley/Nic       |            |
