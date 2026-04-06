@@ -14,8 +14,8 @@
 | 3/25    | Journey to CD audio           | Nicholas         | 18         |
 | 3/28    | CPOSC                         |                  |  8         |
 | 4/1     | Haskell                       | Ajax             | 15         |
-| 4/4     | Klines?                       |                  |            |
-| 4/8     | Network Theory                | Ripley/Nic       |            |
+| 4/4     | Klines                        |                  |  5         |
+| 4/8     | Network Theory                | Nic              |            |
 | 4/15    | Network Practice              | Ripley/Nic       |            |
 | 4/22    |                               |                  |            |
 | 4/25    | CS Picnic                     |                  |            |
