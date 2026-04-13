@@ -16,8 +16,8 @@
 | 4/1     | Haskell                       | Ajax             | 15         |
 | 4/4     | Klines                        |                  |  5         |
 | 4/8     | Network Theory                | Nic              | 14         |
-| 4/15    | Network Practice              | Ripley/Nic       |            |
-| 4/22    |                               |                  |            |
+| 4/15    | Network Lab                   | Ripley/Nic       |            |
+| 4/22    | Lightning talks               |                  |            |
 | 4/25    | CS Picnic                     |                  |            |
 | 5/6     | Send-off dinner               |                  |            |
 | 5/17    | EXAMS                         |                  |            |
