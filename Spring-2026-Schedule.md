@@ -17,7 +17,7 @@
 | 4/4     | Klines                        |                  |  5         |
 | 4/8     | Network Theory                | Nic              | 14         |
 | 4/15    | Network Lab                   | Ripley/Nic       | 14         |
-| 4/22    | Lightning talks               |                  |            |
+| 4/22    | Lightning talks               |                  | 15         |
 | 4/25    | CS Picnic                     |                  |            |
 | 4/29    | Send-off dinner               |                  |            |
 | 5/6     | Study-break ehall             |                  |            |
