@@ -20,8 +20,8 @@
 | 4/22    | Lightning talks               |                  | 15         |
 | 4/25    | CS Picnic                     |                  |            |
 | 4/29    | Send-off dinner               |                  | 17         |
+| 4/4     | Bella                         |                  |  5         |
 | 5/6     | Study-break ehall             |                  |            |
-| 5/17    | EXAMS                         |                  |            |
 
 ## Ideas
 
