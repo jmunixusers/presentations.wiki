@@ -1,9 +1,10 @@
 Welcome to the presentations wiki! Semester calendars are available below to see what meetings are coming up, or what we've done in years past.
 
 Current:
-* [[Spring 2026 Schedule]]
+* [[Fall 2026 Schedule]]
 
 Archive:
+* [[Spring 2026 Schedule]]
 * [[Fall 2025 Schedule]]
 * [[Spring 2025 Schedule]]
 * [[Fall 2024 Schedule]]
