@@ -21,3 +21,23 @@
 | 12/2    |                               |                  |            |
 | 12/9    | Jalisco                       |                  |            |
 | 12/16   | Finals dinner                 |                  |            |
+
+
+## Ideas
+
+- Ansible
+- awk scripting
+- BASH/Shell scripting
+- Copyright/licensing
+- Debugging Linux - /var/log, dmesg, journald, strace/ltrace, etc
+- Dual booting
+- Markdown life (GitHub pages, Marp, Mermaid, Obsidian?)
+- Neovim/editors
+- Networking/routing
+- Open source project management
+- Quantum
+- RSS/Newsboat
+- Software defined radio
+- Stratoshark
+- Syncthing
+- Tmux
