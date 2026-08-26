@@ -5,9 +5,9 @@
 | 8/26    | Classes start                 |                  |            |
 | 8/28    | Student Org Night             |                  |            |
 | 9/2     | Jalisco                       |                  |            |
-| 9/9     |                               |                  |            |
+| 9/9     | Distro swap                   | Nic              |            |
 | 9/10    | CS/IT Org Night               |                  |            |
-| 9/16    |                               |                  |            |
+| 9/16    | Why UUG / lightning           |                  |            |
 | 9/23    |                               |                  |            |
 | 9/30    |                               |                  |            |
 | 10/7    | Fall break                    |                  |            |
