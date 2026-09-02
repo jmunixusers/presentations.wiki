@@ -4,7 +4,7 @@
 |---------|-------------------------------|------------------|------------|
 | 8/26    | Classes start                 |                  |            |
 | 8/28    | Student Org Night             |                  |            |
-| 9/2     | Jalisco @ 6                   |                  |            |
+| 9/2     | Jalisco @ 6                   |                  | 11         |
 | 9/9     | Summer lightning              |                  |            |
 | 9/10    | CS/IT Org Night               |                  |            |
 | 9/16    | Distro? Distro swap. Why UUG? |                  |            |
