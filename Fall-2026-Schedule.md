@@ -9,7 +9,7 @@
 | 9/10    | CS/IT Org Night               |                  |            |
 | 9/16    | Distro? Distro swap. Why UUG? | Nic              | 13         |
 | 9/23    | Homelab and previews          | Connor           |            |
-| 9/30    |                               |                  |            |
+| 9/30    | Local AI                      | Robbie           |            |
 | 10/7    | Fall break                    |                  |            |
 | 10/14   |                               |                  |            |
 | 10/20   | ATO                           |                  |            |
