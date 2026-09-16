@@ -7,7 +7,7 @@
 | 9/2     | Jalisco @ 6                   |                  | 12         |
 | 9/9     | Summer lightning              |                  |  7         |
 | 9/10    | CS/IT Org Night               |                  |            |
-| 9/16    | Distro? Distro swap. Why UUG? | Nic              |            |
+| 9/16    | Distro? Distro swap. Why UUG? | Nic              | 13         |
 | 9/23    | Homelab and previews          | Connor           |            |
 | 9/30    |                               |                  |            |
 | 10/7    | Fall break                    |                  |            |
