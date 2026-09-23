@@ -8,7 +8,7 @@
 | 9/9     | Summer lightning              |                  |  7         |
 | 9/10    | CS/IT Org Night               |                  |            |
 | 9/16    | Distro? Distro swap. Why UUG? | Nic              | 13         |
-| 9/23    | Homelab and previews          | Connor           |            |
+| 9/23    | Homelab                       | Connor           | 11         |
 | 9/30    | Local AI                      | Robbie           |            |
 | 10/7    | Fall break                    |                  |            |
 | 10/14   | Intern Interview              |                  |            |
