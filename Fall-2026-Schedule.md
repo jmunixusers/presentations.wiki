@@ -13,7 +13,7 @@
 | 10/7    | Fall break                    |                  |            |
 | 10/14   | Intern Interview              |                  |            |
 | 10/20   | ATO                           |                  |            |
-| 10/21   |                               |                  |            |
+| 10/21   | BioComputing                  | Leonardo         |            |
 | 10/28   | (No Connor)                   |                  |            |
 | 11/4    |                               |                  |            |
 | 11/11   |                               |                  |            |
