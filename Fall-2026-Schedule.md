@@ -11,7 +11,7 @@
 | 9/23    | Homelab                       | Connor           | 12         |
 | 9/30    | Local AI                      | Robbie           | 10         |
 | 10/7    | Fall break                    |                  |            |
-| 10/14   | Intern Interview              |                  |            |
+| 10/14   | Editors                       |                  |  7         |
 | 10/20   | ATO                           |                  |            |
 | 10/21   | BioComputing                  | Leonardo         |            |
 | 10/28   | (No Connor)                   |                  |            |
