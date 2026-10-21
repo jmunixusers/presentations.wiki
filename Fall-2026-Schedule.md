@@ -13,7 +13,7 @@
 | 10/7    | Fall break                    |                  |            |
 | 10/14   | Editors                       |                  |  8         |
 | 10/20   | ATO                           |                  |            |
-| 10/21   | BioComputing                  | Leonardo         |            |
+| 10/21   | BioComputing                  | Leonardo         | 15         |
 | 10/28   | Compilers? (No Connor)        | Lam              |            |
 | 11/4    |                               |                  |            |
 | 11/11   |                               |                  |            |
