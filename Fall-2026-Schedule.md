@@ -14,7 +14,7 @@
 | 10/14   | Editors                       |                  |  8         |
 | 10/20   | ATO                           |                  |            |
 | 10/21   | BioComputing                  | Leonardo         | 15         |
-| 10/28   | Compilers? (No Connor)        | Lam              |            |
+| 10/28   | Compilers vs AI               | Lam              |  6         |
 | 11/4    |                               |                  |            |
 | 11/11   |                               |                  |            |
 | 11/18   |                               |                  |            |
