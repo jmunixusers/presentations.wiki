@@ -15,7 +15,7 @@
 | 10/20   | ATO                           |                  |            |
 | 10/21   | BioComputing                  | Leonardo         | 15         |
 | 10/28   | Compilers vs AI               | Lam              |  6         |
-| 11/4    |                               |                  |            |
+| 11/4    | Nix                           | Nic              |            |
 | 11/11   |                               |                  |            |
 | 11/18   |                               |                  |            |
 | 11/25   | Thanksgiving                  |                  |            |
