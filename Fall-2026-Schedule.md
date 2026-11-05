@@ -16,8 +16,8 @@
 | 10/21   | BioComputing                  | Leonardo         | 15         |
 | 10/28   | Compilers vs AI               | Lam              |  6         |
 | 11/4    | Nix                           | Nic              |  9         |
-| 11/11   |                               |                  |            |
-| 11/18   |                               |                  |            |
+| 11/11   | Vulkan                        | Luke             |            |
+| 11/18   | Verilog/FPGA                  | Connor           |            |
 | 11/25   | Thanksgiving                  |                  |            |
 | 12/2    |                               |                  |            |
 | 12/9    | Jalisco                       |                  |            |
