@@ -17,7 +17,7 @@
 | 10/28   | Compilers vs AI               | Lam              |  6         |
 | 11/4    | Nix                           | Nic              |  9         |
 | 11/11   | Vulkan                        | Luke             |  7         |
-| 11/18   | Verilog/FPGA                  | Connor           |            |
+| 11/18   | Verilog/FPGA                  | Connor           |  8         |
 | 11/25   | Thanksgiving                  |                  |            |
 | 12/2    |                               |                  |            |
 | 12/9    | Jalisco                       |                  |            |
