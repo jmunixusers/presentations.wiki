@@ -19,7 +19,7 @@
 | 11/11   | Vulkan                        | Luke             |  7         |
 | 11/18   | Verilog/FPGA                  | Connor           |  8         |
 | 11/25   | Thanksgiving                  |                  |            |
-| 12/2    | Lightning Talks               |                  |            |
+| 12/2    | Lightning Talks               |                  |  9         |
 | 12/9    | Jalisco                       |                  |            |
 | 12/16   | Finals dinner                 |                  |            |
 
